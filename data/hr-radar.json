@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:17:31.726913+08:00",
+  "generated_at": "2026-11-29T14:50:44.794802+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -30,7 +30,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-11-23T00:00:00+00:00",
+        "published_at": "2026-11-24T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -53,8 +53,8 @@
         "is_ai_hr": false,
         "category": "政策与劳动合规",
         "id": "48af65b2fda6",
-        "title_zh": "实现薪酬公平是成长型公司面临的挑战",
-        "summary_zh": "薪酬公平至关重要 · 关注员工需求 · 制定合理政策",
+        "title_zh": "实现薪酬公平是新兴公司扩张的关键",
+        "summary_zh": "关注员工公平 · 提升竞争力 · 优化人才管理",
         "relevance": 0.2
       },
       {
@@ -78,7 +78,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-11-23T00:00:00+00:00",
+        "published_at": "2026-11-24T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -132,7 +132,7 @@
         "category": "组织与人才管理",
         "id": "4f77297b6c69",
         "title_zh": "员工福祉不是项目问题，而是体验问题",
-        "summary_zh": "提升员工体验 · 关注身心健康 · 融入企业文化",
+        "summary_zh": "提升员工体验 · 关注身心健康 · 创造支持环境",
         "relevance": 0.17
       }
     ],
@@ -164,7 +164,7 @@
         "category": "学习发展与技能转型",
         "id": "70c4b0eb2e37",
         "title_zh": "培训是AI应用的关键——但仍遇障碍",
-        "summary_zh": "培训至关重要 · 遇到障碍 · 需要解决",
+        "summary_zh": "培训关键 · 遇到障碍 · 需要解决",
         "relevance": 0.73
       },
       {
@@ -212,8 +212,23 @@
         "category": "案例、报告与趋势",
         "id": "ea211a18ba25",
         "title_zh": "许多公司使用AI，但很少与文化建设相结合，报告称",
-        "summary_zh": "使用AI · 文化变革 · 报告指出",
+        "summary_zh": "使用AI · 文化变革 · AI结合不足",
         "relevance": 0.5
+      },
+      {
+        "title": "AIHOT 日报 · 2026-11-29 — MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+        "url": "https://aihot.news/daily/2026-11-29",
+        "published_at": "2026-11-29T00:00:37+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "49fe0419f3b0",
+        "title_zh": "AIHOT 日报 · 2026-11-29 — M",
+        "summary_zh": "评估模型逆向能力 · 使用 Rust 语言 · 克隆知名软件",
+        "relevance": 0.2
       },
       {
         "title": "AIHOT 日报 · 2026-11-28 — 实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
@@ -257,7 +272,7 @@
         "category": "案例、报告与趋势",
         "id": "917193893653",
         "title_zh": "AIHOT 日报 · 2026-11-26 — A",
-        "summary_zh": "验证方法回顾 · 迁移至 Rust · Python 对比分析",
+        "summary_zh": "验证方法复盘 · 迁移细节 · Rust优势",
         "relevance": 0.2
       },
       {
@@ -304,21 +319,6 @@
         "title_zh": "AIHOT 日报 · 2026-11-23 — O",
         "summary_zh": "困惑度作共享指标 · 公开内部预训练数据 · 推动行业透明度",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-11-22 — Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-        "url": "https://aihot.news/daily/2026-11-22",
-        "published_at": "2026-11-22T00:00:32+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "a2cd237ecb96",
-        "title_zh": "AIHOT 日报 · 2026-11-22 — A",
-        "summary_zh": "Anthropic与Claude证明黎曼猜想 · 斯坦福发布人类竞争草稿 · 两者竞争激烈",
-        "relevance": 0.2
       }
     ]
   },
@@ -341,7 +341,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-11-23T00:00:00+00:00",
+      "published_at": "2026-11-24T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -356,7 +356,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-11-23T00:00:00+00:00",
+      "published_at": "2026-11-24T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -395,7 +395,7 @@
       "category": "学习发展与技能转型",
       "id": "70c4b0eb2e37",
       "title_zh": "培训是AI应用的关键——但仍遇障碍",
-      "summary_zh": "培训至关重要 · 遇到障碍 · 需要解决",
+      "summary_zh": "培训关键 · 遇到障碍 · 需要解决",
       "relevance": 0.73
     },
     {
@@ -410,7 +410,7 @@
       "category": "案例、报告与趋势",
       "id": "ea211a18ba25",
       "title_zh": "许多公司使用AI，但很少与文化建设相结合，报告称",
-      "summary_zh": "使用AI · 文化变革 · 报告指出",
+      "summary_zh": "使用AI · 文化变革 · AI结合不足",
       "relevance": 0.5
     },
     {
@@ -427,6 +427,21 @@
       "title_zh": "HYROX教会我的领导力与发展",
       "summary_zh": "提升团队协作 · 培养坚韧精神 · 强化目标导向",
       "relevance": 0.33
+    },
+    {
+      "title": "AIHOT 日报 · 2026-11-29 — MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "url": "https://aihot.news/daily/2026-11-29",
+      "published_at": "2026-11-29T00:00:37+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "49fe0419f3b0",
+      "title_zh": "AIHOT 日报 · 2026-11-29 — M",
+      "summary_zh": "评估模型逆向能力 · 使用 Rust 语言 · 克隆知名软件",
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-11-28 — 实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
@@ -470,7 +485,7 @@
       "category": "案例、报告与趋势",
       "id": "917193893653",
       "title_zh": "AIHOT 日报 · 2026-11-26 — A",
-      "summary_zh": "验证方法回顾 · 迁移至 Rust · Python 对比分析",
+      "summary_zh": "验证方法复盘 · 迁移细节 · Rust优势",
       "relevance": 0.2
     },
     {
@@ -519,21 +534,6 @@
       "relevance": 0.2
     },
     {
-      "title": "AIHOT 日报 · 2026-11-22 — Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-      "url": "https://aihot.news/daily/2026-11-22",
-      "published_at": "2026-11-22T00:00:32+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "a2cd237ecb96",
-      "title_zh": "AIHOT 日报 · 2026-11-22 — A",
-      "summary_zh": "Anthropic与Claude证明黎曼猜想 · 斯坦福发布人类竞争草稿 · 两者竞争激烈",
-      "relevance": 0.2
-    },
-    {
       "title": "Pay Equity as Emerging Companies Scale",
       "url": "https://www.littler.com/events/pay-equity-emerging-companies-scale",
       "published_at": "2026-11-25T20:48:04+00:00",
@@ -544,8 +544,8 @@
       "is_ai_hr": false,
       "category": "政策与劳动合规",
       "id": "48af65b2fda6",
-      "title_zh": "实现薪酬公平是成长型公司面临的挑战",
-      "summary_zh": "薪酬公平至关重要 · 关注员工需求 · 制定合理政策",
+      "title_zh": "实现薪酬公平是新兴公司扩张的关键",
+      "summary_zh": "关注员工公平 · 提升竞争力 · 优化人才管理",
       "relevance": 0.2
     },
     {
@@ -620,7 +620,7 @@
       "category": "组织与人才管理",
       "id": "4f77297b6c69",
       "title_zh": "员工福祉不是项目问题，而是体验问题",
-      "summary_zh": "提升员工体验 · 关注身心健康 · 融入企业文化",
+      "summary_zh": "提升员工体验 · 关注身心健康 · 创造支持环境",
       "relevance": 0.17
     }
   ]
