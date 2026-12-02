@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:27:29.342950+08:00",
+  "generated_at": "2026-12-03T05:05:40.487113+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -13,24 +13,9 @@
   "items_by_category": {
     "政策与劳动合规": [
       {
-        "title": "Collective action rights under FLSA are not waivable without an arbitration agreement, judge rules",
-        "url": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
-        "published_at": "2026-11-25T18:06:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "6348710d6065",
-        "title_zh": "集体行动权在FLSA下不可撤销，法官裁定",
-        "summary_zh": "不可撤销 · 需仲裁协议 · 法官裁定",
-        "relevance": 0.77
-      },
-      {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-11-26T00:00:00+00:00",
+        "published_at": "2026-11-27T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -43,6 +28,36 @@
         "id": "c79ea307e6b8"
       },
       {
+        "title": "DOL sticks with independent contractor proposal, trucking applauds",
+        "url": "https://www.littler.com/press/news/dol-sticks-independent-contractor-proposal-trucking-applauds",
+        "published_at": "2026-12-01T20:33:54+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "e067dcfbe920",
+        "title_zh": "美国劳工部坚持独立承包商提案，卡车运输行业表示赞赏",
+        "summary_zh": "坚持独立承包商提案 · 卡车运输行业赞赏 · 提案获行业支持",
+        "relevance": 0.4
+      },
+      {
+        "title": "DOL Finalizes Independent Contractor Rule",
+        "url": "https://www.littler.com/press/news/dol-finalizes-independent-contractor-rule",
+        "published_at": "2026-12-01T20:30:36+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "99452e510103",
+        "title_zh": "美国劳工部最终确定独立承包商规则",
+        "summary_zh": "独立承包商定义更新 · 税收责任明确 · 影响企业用工成本",
+        "relevance": 0.4
+      },
+      {
         "title": "Littler’s Semi-Annual Rates Update for Minimum Wage, Tips, and Exempt Pay Increases on January 1, 2027 (and Other Developments)",
         "url": "https://www.littler.com/news-analysis/asap/littlers-semi-annual-rates-update-minimum-wage-tips-and-exempt-pay-increases-0",
         "published_at": "2026-11-30T19:38:46+00:00",
@@ -53,24 +68,24 @@
         "is_ai_hr": false,
         "category": "政策与劳动合规",
         "id": "0057542d2e3b",
-        "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及豁免薪资",
-        "summary_zh": "最低工资调整 · 小费标准变化 · 豁免薪资涨幅",
+        "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及免税薪资",
+        "summary_zh": "最低工资调整 · 小费标准变化 · 免税薪资涨幅 ·",
         "relevance": 0.4
       },
       {
-        "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
-        "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/",
-        "published_at": "2026-11-30T17:57:00+00:00",
+        "title": "9th Circuit revives Union Pacific worker’s eye-test disability claim",
+        "url": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/",
+        "published_at": "2026-12-01T21:07:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
-        "is_ai_hr": false,
+        "is_ai_hr": true,
         "category": "政策与劳动合规",
-        "id": "33c0f5a88a82",
-        "title_zh": "爱德华·琼斯将支付2300万美元以解决涉嫌询问薪资",
-        "summary_zh": "解决性别薪酬差距 · 支付2300万美元 · 涉嫌询问薪资历史",
-        "relevance": 0.33
+        "id": "d06a0cec982f",
+        "title_zh": "第九巡回法院重审联合太平洋工人视力测试残疾索赔案",
+        "summary_zh": "重审视力测试案 · 涉及残疾索赔 · 法院裁决",
+        "relevance": 0.29
       }
     ],
     "AI 招聘与招聘工具": [],
@@ -93,7 +108,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-11-26T00:00:00+00:00",
+        "published_at": "2026-11-27T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -121,36 +136,6 @@
         "relevance": 0.62
       },
       {
-        "title": "Wendy’s, P.F. Chang’s added new HR leaders in November",
-        "url": "https://www.hrdive.com/news/two-major-restaurant-players-added-new-hr-leaders-in-november/875898/",
-        "published_at": "2026-11-30T20:51:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "组织与人才管理",
-        "id": "db1a7038489e",
-        "title_zh": "Wendy’s、P.F. Chang’s 11月任",
-        "summary_zh": "任命新HR领导 · 加强团队管理 · 优化人力资源配置",
-        "relevance": 0.33
-      },
-      {
-        "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience",
-        "url": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
-        "published_at": "2026-11-30T10:00:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "组织与人才管理",
-        "id": "6d8eea44c694",
-        "title_zh": "混乱的成本：为何碎片化福利技术破坏员工体验",
-        "summary_zh": "成本增加 · 员工体验受损 · 效率低下",
-        "relevance": 0.33
-      },
-      {
         "title": "Framework: How to practically assess inclusive leadership",
         "url": "https://hrzone.com/framework-how-to-practically-assess-inclusive-leadership/",
         "published_at": "2026-11-30T08:00:00+00:00",
@@ -164,42 +149,57 @@
         "title_zh": "构建框架：如何实际评估包容性领导力",
         "summary_zh": "评估包容性领导力 · 实践方法 · 提升团队凝聚力",
         "relevance": 0.33
-      },
-      {
-        "title": "What HYROX taught me about leadership and development",
-        "url": "https://www.chieflearningofficer.com/2026/11/25/what-hyrox-taught-me-about-leadership-and-development/",
-        "published_at": "2026-11-25T07:00:00+00:00",
-        "source_id": "clo",
-        "source_name": "Chief Learning Officer",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "组织与人才管理",
-        "id": "736a85a7fb43",
-        "title_zh": "HYROX教会我的领导力与发展",
-        "summary_zh": "提升团队协作 · 培养坚韧精神 · 强化目标导向",
-        "relevance": 0.33
       }
     ],
     "学习发展与技能转型": [
       {
-        "title": "Employers are asking candidates about AI skills. The answers rarely count.",
-        "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/",
-        "published_at": "2026-11-30T10:00:00+00:00",
+        "title": "Workers using AI say they feel like managers — without the training",
+        "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+        "published_at": "2026-12-01T15:30:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": true,
         "category": "学习发展与技能转型",
-        "id": "499f4ef57be0",
-        "title_zh": "雇主询问应聘者AI技能，答案通常不被重视",
-        "summary_zh": "询问AI技能 · 答案价值低 · 招聘趋势",
-        "relevance": 0.77
+        "id": "ed113f57af02",
+        "title_zh": "员工使用AI自称像经理一样工作——无需培训",
+        "summary_zh": "像经理一样工作 · 无需培训 · AI赋能",
+        "relevance": 0.73
       }
     ],
     "HR 产品与数字化": [],
     "案例、报告与趋势": [
+      {
+        "title": "AI in Litigation: The UK Civil Justice Council’s Recommendations",
+        "url": "https://www.littler.com/news-analysis/asap/ai-litigation-uk-civil-justice-councils-recommendations",
+        "published_at": "2026-12-02T16:33:40+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "b4644872bdf8",
+        "title_zh": "人工智能在诉讼：英国民事司法委员会的建议",
+        "summary_zh": "AI应用于诉讼 · 提升效率 · 改善公正性",
+        "relevance": 0.6
+      },
+      {
+        "title": "Retail Self-Checkouts Targeted in Fight to Shield Jobs From AI",
+        "url": "https://www.littler.com/press/news/retail-self-checkouts-targeted-fight-shield-jobs-ai",
+        "published_at": "2026-12-01T20:39:14+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "e116f01364c1",
+        "title_zh": "零售自助结账设备在AI冲击就业的防御战中成为目标",
+        "summary_zh": "保护就业 · 抵制AI · 引发关注",
+        "relevance": 0.6
+      },
       {
         "title": "Spain: New Pay Transparency Rules Confirmed",
         "url": "https://www.littler.com/news-analysis/asap/spain-new-pay-transparency-rules-confirmed",
@@ -227,8 +227,23 @@
         "category": "案例、报告与趋势",
         "id": "8e92c08444bb",
         "title_zh": "更多雇主称AI推动而非减少就业增长",
-        "summary_zh": "AI促进就业 · 增加岗位 · 改变趋势",
+        "summary_zh": "AI促进就业 · 增加岗位 · 改变格局",
         "relevance": 0.5
+      },
+      {
+        "title": "AIHOT 日报 · 2026-12-02 — SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+        "url": "https://aihot.news/daily/2026-12-02",
+        "published_at": "2026-12-02T05:20:48+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "5b6655ca96c7",
+        "title_zh": "AIHOT 日报 · 2026-12-02 — S",
+        "summary_zh": "Day-0支持 · 开源模型 · 合作开发",
+        "relevance": 0.2
       },
       {
         "title": "AIHOT 日报 · 2026-11-30 — 今日安静，无大事发生",
@@ -304,55 +319,10 @@
         "title_zh": "AIHOT 日报 · 2026-11-26 — A",
         "summary_zh": "验证方法复盘 · 迁移细节 · Rust优势",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-11-25 — Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-        "url": "https://aihot.news/daily/2026-11-25",
-        "published_at": "2026-11-25T00:00:36+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "5d4ce6994a0f",
-        "title_zh": "AIHOT 日报 · 2026-11-25 — C",
-        "summary_zh": "可安装为桌面应用 · 支持Mac和Windows · 新功能发布",
-        "relevance": 0.2
       }
     ]
   },
   "all_items": [
-    {
-      "title": "Employers are asking candidates about AI skills. The answers rarely count.",
-      "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/",
-      "published_at": "2026-11-30T10:00:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "学习发展与技能转型",
-      "id": "499f4ef57be0",
-      "title_zh": "雇主询问应聘者AI技能，答案通常不被重视",
-      "summary_zh": "询问AI技能 · 答案价值低 · 招聘趋势",
-      "relevance": 0.77
-    },
-    {
-      "title": "Collective action rights under FLSA are not waivable without an arbitration agreement, judge rules",
-      "url": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
-      "published_at": "2026-11-25T18:06:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "6348710d6065",
-      "title_zh": "集体行动权在FLSA下不可撤销，法官裁定",
-      "summary_zh": "不可撤销 · 需仲裁协议 · 法官裁定",
-      "relevance": 0.77
-    },
     {
       "title": "Authentic leadership in the age of AI: Keeping work human",
       "url": "https://hrzone.com/authentic-leadership-in-the-age-of-a/",
@@ -371,7 +341,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-11-26T00:00:00+00:00",
+      "published_at": "2026-11-27T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -386,7 +356,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-11-26T00:00:00+00:00",
+      "published_at": "2026-11-27T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -397,6 +367,21 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
+    },
+    {
+      "title": "Workers using AI say they feel like managers — without the training",
+      "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+      "published_at": "2026-12-01T15:30:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "学习发展与技能转型",
+      "id": "ed113f57af02",
+      "title_zh": "员工使用AI自称像经理一样工作——无需培训",
+      "summary_zh": "像经理一样工作 · 无需培训 · AI赋能",
+      "relevance": 0.73
     },
     {
       "title": "AIHOT 日报 · 2026-12-01 — Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
@@ -412,6 +397,36 @@
       "title_zh": "AIHOT 日报 · 2026-12-01 — D",
       "summary_zh": "前沿 AI 立法原则 · 自愿安全行动 · Dario Amodei 提出",
       "relevance": 0.62
+    },
+    {
+      "title": "AI in Litigation: The UK Civil Justice Council’s Recommendations",
+      "url": "https://www.littler.com/news-analysis/asap/ai-litigation-uk-civil-justice-councils-recommendations",
+      "published_at": "2026-12-02T16:33:40+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "b4644872bdf8",
+      "title_zh": "人工智能在诉讼：英国民事司法委员会的建议",
+      "summary_zh": "AI应用于诉讼 · 提升效率 · 改善公正性",
+      "relevance": 0.6
+    },
+    {
+      "title": "Retail Self-Checkouts Targeted in Fight to Shield Jobs From AI",
+      "url": "https://www.littler.com/press/news/retail-self-checkouts-targeted-fight-shield-jobs-ai",
+      "published_at": "2026-12-01T20:39:14+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "e116f01364c1",
+      "title_zh": "零售自助结账设备在AI冲击就业的防御战中成为目标",
+      "summary_zh": "保护就业 · 抵制AI · 引发关注",
+      "relevance": 0.6
     },
     {
       "title": "Spain: New Pay Transparency Rules Confirmed",
@@ -440,8 +455,38 @@
       "category": "案例、报告与趋势",
       "id": "8e92c08444bb",
       "title_zh": "更多雇主称AI推动而非减少就业增长",
-      "summary_zh": "AI促进就业 · 增加岗位 · 改变趋势",
+      "summary_zh": "AI促进就业 · 增加岗位 · 改变格局",
       "relevance": 0.5
+    },
+    {
+      "title": "DOL sticks with independent contractor proposal, trucking applauds",
+      "url": "https://www.littler.com/press/news/dol-sticks-independent-contractor-proposal-trucking-applauds",
+      "published_at": "2026-12-01T20:33:54+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "e067dcfbe920",
+      "title_zh": "美国劳工部坚持独立承包商提案，卡车运输行业表示赞赏",
+      "summary_zh": "坚持独立承包商提案 · 卡车运输行业赞赏 · 提案获行业支持",
+      "relevance": 0.4
+    },
+    {
+      "title": "DOL Finalizes Independent Contractor Rule",
+      "url": "https://www.littler.com/press/news/dol-finalizes-independent-contractor-rule",
+      "published_at": "2026-12-01T20:30:36+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "99452e510103",
+      "title_zh": "美国劳工部最终确定独立承包商规则",
+      "summary_zh": "独立承包商定义更新 · 税收责任明确 · 影响企业用工成本",
+      "relevance": 0.4
     },
     {
       "title": "Littler’s Semi-Annual Rates Update for Minimum Wage, Tips, and Exempt Pay Increases on January 1, 2027 (and Other Developments)",
@@ -454,54 +499,9 @@
       "is_ai_hr": false,
       "category": "政策与劳动合规",
       "id": "0057542d2e3b",
-      "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及豁免薪资",
-      "summary_zh": "最低工资调整 · 小费标准变化 · 豁免薪资涨幅",
+      "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及免税薪资",
+      "summary_zh": "最低工资调整 · 小费标准变化 · 免税薪资涨幅 ·",
       "relevance": 0.4
-    },
-    {
-      "title": "Wendy’s, P.F. Chang’s added new HR leaders in November",
-      "url": "https://www.hrdive.com/news/two-major-restaurant-players-added-new-hr-leaders-in-november/875898/",
-      "published_at": "2026-11-30T20:51:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "组织与人才管理",
-      "id": "db1a7038489e",
-      "title_zh": "Wendy’s、P.F. Chang’s 11月任",
-      "summary_zh": "任命新HR领导 · 加强团队管理 · 优化人力资源配置",
-      "relevance": 0.33
-    },
-    {
-      "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
-      "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/",
-      "published_at": "2026-11-30T17:57:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "33c0f5a88a82",
-      "title_zh": "爱德华·琼斯将支付2300万美元以解决涉嫌询问薪资",
-      "summary_zh": "解决性别薪酬差距 · 支付2300万美元 · 涉嫌询问薪资历史",
-      "relevance": 0.33
-    },
-    {
-      "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience",
-      "url": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
-      "published_at": "2026-11-30T10:00:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "组织与人才管理",
-      "id": "6d8eea44c694",
-      "title_zh": "混乱的成本：为何碎片化福利技术破坏员工体验",
-      "summary_zh": "成本增加 · 员工体验受损 · 效率低下",
-      "relevance": 0.33
     },
     {
       "title": "Framework: How to practically assess inclusive leadership",
@@ -519,19 +519,34 @@
       "relevance": 0.33
     },
     {
-      "title": "What HYROX taught me about leadership and development",
-      "url": "https://www.chieflearningofficer.com/2026/11/25/what-hyrox-taught-me-about-leadership-and-development/",
-      "published_at": "2026-11-25T07:00:00+00:00",
-      "source_id": "clo",
-      "source_name": "Chief Learning Officer",
+      "title": "9th Circuit revives Union Pacific worker’s eye-test disability claim",
+      "url": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/",
+      "published_at": "2026-12-01T21:07:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "政策与劳动合规",
+      "id": "d06a0cec982f",
+      "title_zh": "第九巡回法院重审联合太平洋工人视力测试残疾索赔案",
+      "summary_zh": "重审视力测试案 · 涉及残疾索赔 · 法院裁决",
+      "relevance": 0.29
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-02 — SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "url": "https://aihot.news/daily/2026-12-02",
+      "published_at": "2026-12-02T05:20:48+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
       "is_ai_hr": false,
-      "category": "组织与人才管理",
-      "id": "736a85a7fb43",
-      "title_zh": "HYROX教会我的领导力与发展",
-      "summary_zh": "提升团队协作 · 培养坚韧精神 · 强化目标导向",
-      "relevance": 0.33
+      "category": "案例、报告与趋势",
+      "id": "5b6655ca96c7",
+      "title_zh": "AIHOT 日报 · 2026-12-02 — S",
+      "summary_zh": "Day-0支持 · 开源模型 · 合作开发",
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-11-30 — 今日安静，无大事发生",
@@ -606,21 +621,6 @@
       "id": "917193893653",
       "title_zh": "AIHOT 日报 · 2026-11-26 — A",
       "summary_zh": "验证方法复盘 · 迁移细节 · Rust优势",
-      "relevance": 0.2
-    },
-    {
-      "title": "AIHOT 日报 · 2026-11-25 — Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-      "url": "https://aihot.news/daily/2026-11-25",
-      "published_at": "2026-11-25T00:00:36+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "5d4ce6994a0f",
-      "title_zh": "AIHOT 日报 · 2026-11-25 — C",
-      "summary_zh": "可安装为桌面应用 · 支持Mac和Windows · 新功能发布",
       "relevance": 0.2
     }
   ]
