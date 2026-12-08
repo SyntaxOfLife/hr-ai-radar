@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:30:42.709510+08:00",
+  "generated_at": "2026-12-08T18:36:22.262052+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -45,7 +45,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-02T00:00:00+00:00",
+        "published_at": "2026-12-03T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -83,8 +83,23 @@
         "is_ai_hr": false,
         "category": "政策与劳动合规",
         "id": "583af6c51b98",
-        "title_zh": "从国会到州：大选后劳动法展望与问答",
-        "summary_zh": "关注联邦政策 · 州级差异 · 问答环节",
+        "title_zh": "从国会到各州：大选后劳动法展望与问答",
+        "summary_zh": "劳动法将调整 · 关注各州政策 · 提供问答环节",
+        "relevance": 0.6
+      },
+      {
+        "title": "Challenges in applying EU social security coordination to cross-border remote work",
+        "url": "https://www.ela.europa.eu/en/publications/challenges-applying-eu-social-security-coordination-cross-border-remote-work",
+        "published_at": "2026-12-02T08:10:05+00:00",
+        "source_id": "ela",
+        "source_name": "ELA",
+        "source_region": "欧洲",
+        "source_level": "官方政策",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "424276898890",
+        "title_zh": "欧盟社保协调在跨境远程工作中的应用挑战",
+        "summary_zh": "跨境工作社保协调难 · 远程工作界定复杂 · 法律适用存在争议",
         "relevance": 0.6
       },
       {
@@ -118,57 +133,42 @@
         "relevance": 0.4
       },
       {
-        "title": "Littler’s Semi-Annual Rates Update for Minimum Wage, Tips, and Exempt Pay Increases on January 1, 2027 (and Other Developments)",
-        "url": "https://www.littler.com/news-analysis/asap/littlers-semi-annual-rates-update-minimum-wage-tips-and-exempt-pay-increases-0",
-        "published_at": "2026-11-30T19:38:46+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "政策与劳动合规",
-        "id": "0057542d2e3b",
-        "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及豁免薪资",
-        "summary_zh": "最低工资调整 · 小费标准变化 · 豁免薪资涨幅",
-        "relevance": 0.4
-      },
-      {
-        "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
-        "url": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
-        "published_at": "2026-12-03T21:03:00+00:00",
+        "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
+        "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
+        "published_at": "2026-12-07T20:37:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
-        "is_ai_hr": false,
+        "is_ai_hr": true,
         "category": "政策与劳动合规",
-        "id": "ad3cd6a5997d",
-        "title_zh": "民主党人士哀叹EEOC两党合作崩溃——兹andi听",
-        "summary_zh": "两党合作恶化 · EEOC问题 · 民主党担忧",
-        "relevance": 0.33
+        "id": "13a10b6f491b",
+        "title_zh": "美国平等就业委员会怀孕歧视诉讼可能针对佛罗里达扑克",
+        "summary_zh": "怀孕歧视 · 扑克公司 · 法官裁定",
+        "relevance": 0.32
+      },
+      {
+        "title": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
+        "url": "https://www.littler.com/news-analysis/asap/sexual-harassment-claim-settlements-likely-no-longer-taxable",
+        "published_at": "2026-12-04T20:55:31+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": true,
+        "category": "政策与劳动合规",
+        "id": "6bfd62b9d1ae",
+        "title_zh": "性骚扰索赔和解款可能不再征税",
+        "summary_zh": "和解款免税 · 税收政策调整 · 保护受害者权益",
+        "relevance": 0.32
       }
     ],
     "AI 招聘与招聘工具": [],
     "组织与人才管理": [
       {
-        "title": "Authentic leadership in the age of AI: Keeping work human",
-        "url": "https://hrzone.com/authentic-leadership-in-the-age-of-a/",
-        "published_at": "2026-12-01T08:00:00+00:00",
-        "source_id": "hrzone",
-        "source_name": "HRZone",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "组织与人才管理",
-        "id": "323fdbc7525a",
-        "title_zh": "人工智能时代下的真实领导力：让工作保持人性",
-        "summary_zh": "保持人性 · 提升效率 · 创新管理",
-        "relevance": 0.77
-      },
-      {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-02T00:00:00+00:00",
+        "published_at": "2026-12-03T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -179,52 +179,37 @@
         "title_zh": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "summary_zh": "",
         "id": "3c2c2dfc96b7"
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-01 — Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
-        "url": "https://aihot.news/daily/2026-12-01",
-        "published_at": "2026-12-01T00:00:34+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": true,
-        "category": "组织与人才管理",
-        "id": "3f43641c913b",
-        "title_zh": "AIHOT 日报 · 2026-12-01 — D",
-        "summary_zh": "前沿 AI 立法原则 · 自愿安全行动 · Dario Amodei 提出",
-        "relevance": 0.62
       }
     ],
     "学习发展与技能转型": [
       {
-        "title": "Nvidia partners with colleges, universities to develop training courses",
-        "url": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
-        "published_at": "2026-12-04T20:40:00+00:00",
+        "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+        "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+        "published_at": "2026-12-07T10:00:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": true,
         "category": "学习发展与技能转型",
-        "id": "85cdee1df52d",
-        "title_zh": "英伟达与高校合作开发培训课程",
-        "summary_zh": "合作开发课程 · 培养专业人才 · 提升行业技能",
-        "relevance": 0.73
+        "id": "5572be9f7f00",
+        "title_zh": "超过一半公司选择培训而非招聘来提升AI技能。员工培",
+        "summary_zh": "培训优先 · AI技能 · 员工参与",
+        "relevance": 0.77
       },
       {
-        "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
-        "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
-        "published_at": "2026-12-03T21:02:00+00:00",
+        "title": "Why on-the-job training is more in vogue — for some industries",
+        "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
+        "published_at": "2026-12-07T20:36:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": true,
         "category": "学习发展与技能转型",
-        "id": "82dec0d70353",
-        "title_zh": "驾驭AI需10项独特人类技能，Resume Now",
-        "summary_zh": "沟通协作 · 创新思维 · 解决问题",
+        "id": "d1a3ffe0e0fd",
+        "title_zh": "为何在职培训更受欢迎——对某些行业而言",
+        "summary_zh": "在职培训需求增加 · 提升员工技能 · 适用于特定行业",
         "relevance": 0.73
       }
     ],
@@ -242,7 +227,7 @@
         "category": "案例、报告与趋势",
         "id": "b4644872bdf8",
         "title_zh": "人工智能在诉讼：英国民事司法委员会的建议",
-        "summary_zh": "AI应用于诉讼 · 提升效率 · 改善公正性",
+        "summary_zh": "利用AI提高效率 · 降低成本 · 促进公正",
         "relevance": 0.6
       },
       {
@@ -261,19 +246,19 @@
         "relevance": 0.6
       },
       {
-        "title": "Spain: New Pay Transparency Rules Confirmed",
-        "url": "https://www.littler.com/news-analysis/asap/spain-new-pay-transparency-rules-confirmed",
-        "published_at": "2026-11-30T16:25:22+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
+        "title": "Don’t wait until January: build your 2027 workforce strategy now",
+        "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
+        "published_at": "2026-12-07T10:00:00+00:00",
+        "source_id": "hr_dive",
+        "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
-        "id": "7563898f9bcf",
-        "title_zh": "西班牙：新薪酬透明度规则确认",
-        "summary_zh": "薪酬公开 · 法律规定 · 影响企业",
-        "relevance": 0.6
+        "id": "960599bb18ac",
+        "title_zh": "不要等到1月：立即制定2027年人才战略",
+        "summary_zh": "制定战略 · 关注2027 · 立即行动",
+        "relevance": 0.5
       },
       {
         "title": "Best HR Course Providers Compared: AIHR vs. SHRM, HRCI, Coursera, and More",
@@ -301,8 +286,8 @@
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
         "id": "237a20c076db",
-        "title_zh": "谁该加薪？HR指南：加薪攻略[附免费计算模板]",
-        "summary_zh": "加薪标准明确 · 提供计算模板 · 员工绩效评估",
+        "title_zh": "谁该加薪？HR指南：加薪技巧[附免费计算模板]",
+        "summary_zh": "加薪标准 · 提供模板 · 提升效率",
         "relevance": 0.5
       },
       {
@@ -318,6 +303,21 @@
         "id": "1ba94169c4f9",
         "title_zh": "转型失败的真实原因：文化天花板",
         "summary_zh": "文化障碍 · 效果不佳 · 难以改变",
+        "relevance": 0.5
+      },
+      {
+        "title": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
+        "url": "https://www.chieflearningofficer.com/2026/12/07/ceos-are-bullish-on-ais-potential-the-rest-of-the-company-not-so-much/",
+        "published_at": "2026-12-07T18:14:04+00:00",
+        "source_id": "clo",
+        "source_name": "Chief Learning Officer",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "f8cd180365a6",
+        "title_zh": "CEO看好AI潜力，其余员工不然",
+        "summary_zh": "CEO看好AI · 员工态度消极 · AI潜力巨大",
         "relevance": 0.5
       }
     ]
@@ -339,18 +339,18 @@
       "relevance": 0.81
     },
     {
-      "title": "Authentic leadership in the age of AI: Keeping work human",
-      "url": "https://hrzone.com/authentic-leadership-in-the-age-of-a/",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "source_id": "hrzone",
-      "source_name": "HRZone",
+      "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+      "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": true,
-      "category": "组织与人才管理",
-      "id": "323fdbc7525a",
-      "title_zh": "人工智能时代下的真实领导力：让工作保持人性",
-      "summary_zh": "保持人性 · 提升效率 · 创新管理",
+      "category": "学习发展与技能转型",
+      "id": "5572be9f7f00",
+      "title_zh": "超过一半公司选择培训而非招聘来提升AI技能。员工培",
+      "summary_zh": "培训优先 · AI技能 · 员工参与",
       "relevance": 0.77
     },
     {
@@ -371,7 +371,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-02T00:00:00+00:00",
+      "published_at": "2026-12-03T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -386,7 +386,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-02T00:00:00+00:00",
+      "published_at": "2026-12-03T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -397,6 +397,21 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
+    },
+    {
+      "title": "Why on-the-job training is more in vogue — for some industries",
+      "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
+      "published_at": "2026-12-07T20:36:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "学习发展与技能转型",
+      "id": "d1a3ffe0e0fd",
+      "title_zh": "为何在职培训更受欢迎——对某些行业而言",
+      "summary_zh": "在职培训需求增加 · 提升员工技能 · 适用于特定行业",
+      "relevance": 0.73
     },
     {
       "title": "Nexstar prevails in FMLA case despite director’s awkward text message",
@@ -414,51 +429,6 @@
       "relevance": 0.73
     },
     {
-      "title": "Nvidia partners with colleges, universities to develop training courses",
-      "url": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
-      "published_at": "2026-12-04T20:40:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "学习发展与技能转型",
-      "id": "85cdee1df52d",
-      "title_zh": "英伟达与高校合作开发培训课程",
-      "summary_zh": "合作开发课程 · 培养专业人才 · 提升行业技能",
-      "relevance": 0.73
-    },
-    {
-      "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
-      "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
-      "published_at": "2026-12-03T21:02:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "学习发展与技能转型",
-      "id": "82dec0d70353",
-      "title_zh": "驾驭AI需10项独特人类技能，Resume Now",
-      "summary_zh": "沟通协作 · 创新思维 · 解决问题",
-      "relevance": 0.73
-    },
-    {
-      "title": "AIHOT 日报 · 2026-12-01 — Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
-      "url": "https://aihot.news/daily/2026-12-01",
-      "published_at": "2026-12-01T00:00:34+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": true,
-      "category": "组织与人才管理",
-      "id": "3f43641c913b",
-      "title_zh": "AIHOT 日报 · 2026-12-01 — D",
-      "summary_zh": "前沿 AI 立法原则 · 自愿安全行动 · Dario Amodei 提出",
-      "relevance": 0.62
-    },
-    {
       "title": "From Congress to the States: A Post-Election Labor Law Outlook and Q&A",
       "url": "https://www.littler.com/events/congress-states-post-election-labor-law-outlook-and-qa",
       "published_at": "2026-12-04T21:05:02+00:00",
@@ -469,8 +439,8 @@
       "is_ai_hr": false,
       "category": "政策与劳动合规",
       "id": "583af6c51b98",
-      "title_zh": "从国会到州：大选后劳动法展望与问答",
-      "summary_zh": "关注联邦政策 · 州级差异 · 问答环节",
+      "title_zh": "从国会到各州：大选后劳动法展望与问答",
+      "summary_zh": "劳动法将调整 · 关注各州政策 · 提供问答环节",
       "relevance": 0.6
     },
     {
@@ -485,7 +455,7 @@
       "category": "案例、报告与趋势",
       "id": "b4644872bdf8",
       "title_zh": "人工智能在诉讼：英国民事司法委员会的建议",
-      "summary_zh": "AI应用于诉讼 · 提升效率 · 改善公正性",
+      "summary_zh": "利用AI提高效率 · 降低成本 · 促进公正",
       "relevance": 0.6
     },
     {
@@ -504,19 +474,34 @@
       "relevance": 0.6
     },
     {
-      "title": "Spain: New Pay Transparency Rules Confirmed",
-      "url": "https://www.littler.com/news-analysis/asap/spain-new-pay-transparency-rules-confirmed",
-      "published_at": "2026-11-30T16:25:22+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
+      "title": "Challenges in applying EU social security coordination to cross-border remote work",
+      "url": "https://www.ela.europa.eu/en/publications/challenges-applying-eu-social-security-coordination-cross-border-remote-work",
+      "published_at": "2026-12-02T08:10:05+00:00",
+      "source_id": "ela",
+      "source_name": "ELA",
+      "source_region": "欧洲",
+      "source_level": "官方政策",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "424276898890",
+      "title_zh": "欧盟社保协调在跨境远程工作中的应用挑战",
+      "summary_zh": "跨境工作社保协调难 · 远程工作界定复杂 · 法律适用存在争议",
+      "relevance": 0.6
+    },
+    {
+      "title": "Don’t wait until January: build your 2027 workforce strategy now",
+      "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": false,
       "category": "案例、报告与趋势",
-      "id": "7563898f9bcf",
-      "title_zh": "西班牙：新薪酬透明度规则确认",
-      "summary_zh": "薪酬公开 · 法律规定 · 影响企业",
-      "relevance": 0.6
+      "id": "960599bb18ac",
+      "title_zh": "不要等到1月：立即制定2027年人才战略",
+      "summary_zh": "制定战略 · 关注2027 · 立即行动",
+      "relevance": 0.5
     },
     {
       "title": "Best HR Course Providers Compared: AIHR vs. SHRM, HRCI, Coursera, and More",
@@ -544,8 +529,8 @@
       "is_ai_hr": false,
       "category": "案例、报告与趋势",
       "id": "237a20c076db",
-      "title_zh": "谁该加薪？HR指南：加薪攻略[附免费计算模板]",
-      "summary_zh": "加薪标准明确 · 提供计算模板 · 员工绩效评估",
+      "title_zh": "谁该加薪？HR指南：加薪技巧[附免费计算模板]",
+      "summary_zh": "加薪标准 · 提供模板 · 提升效率",
       "relevance": 0.5
     },
     {
@@ -561,6 +546,21 @@
       "id": "1ba94169c4f9",
       "title_zh": "转型失败的真实原因：文化天花板",
       "summary_zh": "文化障碍 · 效果不佳 · 难以改变",
+      "relevance": 0.5
+    },
+    {
+      "title": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
+      "url": "https://www.chieflearningofficer.com/2026/12/07/ceos-are-bullish-on-ais-potential-the-rest-of-the-company-not-so-much/",
+      "published_at": "2026-12-07T18:14:04+00:00",
+      "source_id": "clo",
+      "source_name": "Chief Learning Officer",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "f8cd180365a6",
+      "title_zh": "CEO看好AI潜力，其余员工不然",
+      "summary_zh": "CEO看好AI · 员工态度消极 · AI潜力巨大",
       "relevance": 0.5
     },
     {
@@ -594,34 +594,34 @@
       "relevance": 0.4
     },
     {
-      "title": "Littler’s Semi-Annual Rates Update for Minimum Wage, Tips, and Exempt Pay Increases on January 1, 2027 (and Other Developments)",
-      "url": "https://www.littler.com/news-analysis/asap/littlers-semi-annual-rates-update-minimum-wage-tips-and-exempt-pay-increases-0",
-      "published_at": "2026-11-30T19:38:46+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "0057542d2e3b",
-      "title_zh": "利特尔半年度薪资调整报告：最低工资、小费及豁免薪资",
-      "summary_zh": "最低工资调整 · 小费标准变化 · 豁免薪资涨幅",
-      "relevance": 0.4
-    },
-    {
-      "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
-      "url": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
-      "published_at": "2026-12-03T21:03:00+00:00",
+      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
+      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
+      "published_at": "2026-12-07T20:37:00+00:00",
       "source_id": "hr_dive",
       "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
-      "is_ai_hr": false,
+      "is_ai_hr": true,
       "category": "政策与劳动合规",
-      "id": "ad3cd6a5997d",
-      "title_zh": "民主党人士哀叹EEOC两党合作崩溃——兹andi听",
-      "summary_zh": "两党合作恶化 · EEOC问题 · 民主党担忧",
-      "relevance": 0.33
+      "id": "13a10b6f491b",
+      "title_zh": "美国平等就业委员会怀孕歧视诉讼可能针对佛罗里达扑克",
+      "summary_zh": "怀孕歧视 · 扑克公司 · 法官裁定",
+      "relevance": 0.32
+    },
+    {
+      "title": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
+      "url": "https://www.littler.com/news-analysis/asap/sexual-harassment-claim-settlements-likely-no-longer-taxable",
+      "published_at": "2026-12-04T20:55:31+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "政策与劳动合规",
+      "id": "6bfd62b9d1ae",
+      "title_zh": "性骚扰索赔和解款可能不再征税",
+      "summary_zh": "和解款免税 · 税收政策调整 · 保护受害者权益",
+      "relevance": 0.32
     }
   ]
 }
