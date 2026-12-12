@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:35:17.522252+08:00",
+  "generated_at": "2026-12-12T22:24:46.945655+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -13,24 +13,9 @@
   "items_by_category": {
     "政策与劳动合规": [
       {
-        "title": "Court Holds That 3-Year Limitations Period Applies to Claims Under the Pa. Minimum Wage Act",
-        "url": "https://www.littler.com/press/external-publication/court-holds-3-year-limitations-period-applies-claims-under-pa-minimum",
-        "published_at": "2026-12-04T20:30:39+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "2db663517d47",
-        "title_zh": "Court Holds That 3-Year Limitations Period Applies to Claims Under the Pa. Minimum Wage Act",
-        "summary_zh": "",
-        "relevance": 0.77
-      },
-      {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-06T00:00:00+00:00",
+        "published_at": "2026-12-07T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -58,19 +43,19 @@
         "relevance": 0.4
       },
       {
-        "title": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
-        "url": "https://www.littler.com/news-analysis/asap/sexual-harassment-claim-settlements-likely-no-longer-taxable",
-        "published_at": "2026-12-04T20:55:31+00:00",
+        "title": "Mexico Increases the Minimum Wage for 2027",
+        "url": "https://www.littler.com/news-analysis/asap/mexico-increases-minimum-wage-2027",
+        "published_at": "2026-12-11T15:03:22+00:00",
         "source_id": "littler",
         "source_name": "Littler",
         "source_region": "全球",
         "source_level": "行业媒体",
-        "is_ai_hr": true,
+        "is_ai_hr": false,
         "category": "政策与劳动合规",
-        "id": "6bfd62b9d1ae",
-        "title_zh": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
+        "id": "552ea3dd72c7",
+        "title_zh": "Mexico Increases the Minimum Wage for 2027",
         "summary_zh": "",
-        "relevance": 0.32
+        "relevance": 0.2
       }
     ],
     "AI 招聘与招聘工具": [],
@@ -78,7 +63,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-06T00:00:00+00:00",
+        "published_at": "2026-12-07T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -124,6 +109,21 @@
         "title_zh": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
         "summary_zh": "",
         "relevance": 0.73
+      },
+      {
+        "title": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
+        "url": "https://www.littler.com/news-analysis/asap/minnesota-supreme-court-sets-aside-mcdonnell-douglas-whistleblower-claims",
+        "published_at": "2026-12-11T15:26:39+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "4d59a54ce341",
+        "title_zh": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
+        "summary_zh": "",
+        "relevance": 0.6
       },
       {
         "title": "How is AI being used to misappropriate trade secrets, and what can employers do?",
@@ -216,6 +216,21 @@
         "relevance": 0.5
       },
       {
+        "title": "AIHOT 日报 · 2026-12-12 — OpenAI 发布旗舰模型 GPT-6.3 Astra",
+        "url": "https://aihot.news/daily/2026-12-12",
+        "published_at": "2026-12-12T02:07:50+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "64ad98ec815b",
+        "title_zh": "AIHOT 日报 · 2026-12-12 — OpenAI 发布旗舰模型 GPT-6.3 Astra",
+        "summary_zh": "",
+        "relevance": 0.2
+      },
+      {
         "title": "AIHOT 日报 · 2026-12-11 — Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
         "url": "https://aihot.news/daily/2026-12-11",
         "published_at": "2026-12-11T00:00:03+00:00",
@@ -304,44 +319,14 @@
         "title_zh": "AIHOT 日报 · 2026-12-06 — Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-        "url": "https://aihot.news/daily/2026-12-05",
-        "published_at": "2026-12-05T00:00:13+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "08a4e2604f63",
-        "title_zh": "AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ]
   },
   "all_items": [
     {
-      "title": "Court Holds That 3-Year Limitations Period Applies to Claims Under the Pa. Minimum Wage Act",
-      "url": "https://www.littler.com/press/external-publication/court-holds-3-year-limitations-period-applies-claims-under-pa-minimum",
-      "published_at": "2026-12-04T20:30:39+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "2db663517d47",
-      "title_zh": "Court Holds That 3-Year Limitations Period Applies to Claims Under the Pa. Minimum Wage Act",
-      "summary_zh": "",
-      "relevance": 0.77
-    },
-    {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-06T00:00:00+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -356,7 +341,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-06T00:00:00+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -397,6 +382,21 @@
       "title_zh": "Best HR Training Programs for Teams in 2026",
       "summary_zh": "",
       "relevance": 0.73
+    },
+    {
+      "title": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
+      "url": "https://www.littler.com/news-analysis/asap/minnesota-supreme-court-sets-aside-mcdonnell-douglas-whistleblower-claims",
+      "published_at": "2026-12-11T15:26:39+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "4d59a54ce341",
+      "title_zh": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
+      "summary_zh": "",
+      "relevance": 0.6
     },
     {
       "title": "How is AI being used to misappropriate trade secrets, and what can employers do?",
@@ -504,19 +504,19 @@
       "relevance": 0.4
     },
     {
-      "title": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
-      "url": "https://www.littler.com/news-analysis/asap/sexual-harassment-claim-settlements-likely-no-longer-taxable",
-      "published_at": "2026-12-04T20:55:31+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
+      "title": "AIHOT 日报 · 2026-12-12 — OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://aihot.news/daily/2026-12-12",
+      "published_at": "2026-12-12T02:07:50+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
       "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "6bfd62b9d1ae",
-      "title_zh": "Sexual Harassment Claim Settlements Likely No Longer Taxable",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "64ad98ec815b",
+      "title_zh": "AIHOT 日报 · 2026-12-12 — OpenAI 发布旗舰模型 GPT-6.3 Astra",
       "summary_zh": "",
-      "relevance": 0.32
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-12-11 — Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
@@ -609,17 +609,17 @@
       "relevance": 0.2
     },
     {
-      "title": "AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-      "url": "https://aihot.news/daily/2026-12-05",
-      "published_at": "2026-12-05T00:00:13+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
+      "title": "Mexico Increases the Minimum Wage for 2027",
+      "url": "https://www.littler.com/news-analysis/asap/mexico-increases-minimum-wage-2027",
+      "published_at": "2026-12-11T15:03:22+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
       "source_region": "全球",
-      "source_level": "AI垂直源",
+      "source_level": "行业媒体",
       "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "08a4e2604f63",
-      "title_zh": "AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "category": "政策与劳动合规",
+      "id": "552ea3dd72c7",
+      "title_zh": "Mexico Increases the Minimum Wage for 2027",
       "summary_zh": "",
       "relevance": 0.2
     }
