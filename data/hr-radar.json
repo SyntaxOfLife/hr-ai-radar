@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:30:20.996948+08:00",
+  "generated_at": "2026-12-16T03:11:40.205471+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -13,9 +13,24 @@
   "items_by_category": {
     "政策与劳动合规": [
       {
+        "title": "Allentown, Pennsylvania Voters Approve Paid Sick Leave Ordinance",
+        "url": "https://www.littler.com/news-analysis/asap/allentown-pennsylvania-voters-approve-paid-sick-leave-ordinance",
+        "published_at": "2026-12-14T21:35:03+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": true,
+        "category": "政策与劳动合规",
+        "id": "d82946fbc1cf",
+        "title_zh": "Allentown, Pennsylvania Voters Approve Paid Sick Leave Ordinance",
+        "summary_zh": "",
+        "relevance": 0.81
+      },
+      {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-09T00:00:00+00:00",
+        "published_at": "2026-12-10T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -56,21 +71,6 @@
         "title_zh": "Mexico Increases the Minimum Wage for 2027",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "FLSA Ruling Bolsters Challenges To Home Care Overtime Rule",
-        "url": "https://www.littler.com/press/external-publication/flsa-ruling-bolsters-challenges-home-care-overtime-rule",
-        "published_at": "2026-12-10T16:54:13+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "政策与劳动合规",
-        "id": "5e4fd4eb9768",
-        "title_zh": "FLSA Ruling Bolsters Challenges To Home Care Overtime Rule",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ],
     "AI 招聘与招聘工具": [],
@@ -78,7 +78,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-09T00:00:00+00:00",
+        "published_at": "2026-12-10T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -89,6 +89,21 @@
         "title_zh": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "summary_zh": "",
         "id": "3c2c2dfc96b7"
+      },
+      {
+        "title": "The leadership bench crisis may already be here",
+        "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
+        "published_at": "2026-12-15T16:33:00+00:00",
+        "source_id": "hr_dive",
+        "source_name": "HR Dive",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "组织与人才管理",
+        "id": "455c2fdcb671",
+        "title_zh": "The leadership bench crisis may already be here",
+        "summary_zh": "",
+        "relevance": 0.33
       }
     ],
     "学习发展与技能转型": [
@@ -141,32 +156,32 @@
         "relevance": 0.6
       },
       {
-        "title": "HR should expect capacity to dip as it implements AI, research says",
-        "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
-        "published_at": "2026-12-10T21:38:00+00:00",
+        "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+        "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
+        "published_at": "2026-12-14T20:59:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
-        "id": "431f1b17efb6",
-        "title_zh": "HR should expect capacity to dip as it implements AI, research says",
+        "id": "de38b520050d",
+        "title_zh": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
         "summary_zh": "",
         "relevance": 0.5
       },
       {
-        "title": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
-        "url": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/",
-        "published_at": "2026-12-10T21:36:00+00:00",
+        "title": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
+        "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
+        "published_at": "2026-12-14T20:58:00+00:00",
         "source_id": "hr_dive",
         "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
-        "id": "92d8f630b573",
-        "title_zh": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
+        "id": "2aa03eb2c2bd",
+        "title_zh": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
         "summary_zh": "",
         "relevance": 0.5
       },
@@ -201,19 +216,19 @@
         "relevance": 0.5
       },
       {
-        "title": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
-        "url": "https://www.chieflearningofficer.com/2026/12/07/ceos-are-bullish-on-ais-potential-the-rest-of-the-company-not-so-much/",
-        "published_at": "2026-12-07T18:14:04+00:00",
-        "source_id": "clo",
-        "source_name": "Chief Learning Officer",
+        "title": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+        "url": "https://aihot.news/daily/2026-12-15",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
         "source_region": "全球",
-        "source_level": "行业媒体",
+        "source_level": "AI垂直源",
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
-        "id": "f8cd180365a6",
-        "title_zh": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
+        "id": "764b0f650d5d",
+        "title_zh": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
         "summary_zh": "",
-        "relevance": 0.5
+        "relevance": 0.2
       },
       {
         "title": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -304,29 +319,29 @@
         "title_zh": "AIHOT 日报 · 2026-12-09 — Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-        "url": "https://aihot.news/daily/2026-12-08",
-        "published_at": "2026-12-08T05:28:23+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "9839ed433ae8",
-        "title_zh": "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ]
   },
   "all_items": [
     {
+      "title": "Allentown, Pennsylvania Voters Approve Paid Sick Leave Ordinance",
+      "url": "https://www.littler.com/news-analysis/asap/allentown-pennsylvania-voters-approve-paid-sick-leave-ordinance",
+      "published_at": "2026-12-14T21:35:03+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "政策与劳动合规",
+      "id": "d82946fbc1cf",
+      "title_zh": "Allentown, Pennsylvania Voters Approve Paid Sick Leave Ordinance",
+      "summary_zh": "",
+      "relevance": 0.81
+    },
+    {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-09T00:00:00+00:00",
+      "published_at": "2026-12-10T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -341,7 +356,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-09T00:00:00+00:00",
+      "published_at": "2026-12-10T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -399,32 +414,32 @@
       "relevance": 0.6
     },
     {
-      "title": "HR should expect capacity to dip as it implements AI, research says",
-      "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
-      "published_at": "2026-12-10T21:38:00+00:00",
+      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
+      "published_at": "2026-12-14T20:59:00+00:00",
       "source_id": "hr_dive",
       "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": false,
       "category": "案例、报告与趋势",
-      "id": "431f1b17efb6",
-      "title_zh": "HR should expect capacity to dip as it implements AI, research says",
+      "id": "de38b520050d",
+      "title_zh": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
       "summary_zh": "",
       "relevance": 0.5
     },
     {
-      "title": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
-      "url": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/",
-      "published_at": "2026-12-10T21:36:00+00:00",
+      "title": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
+      "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
+      "published_at": "2026-12-14T20:58:00+00:00",
       "source_id": "hr_dive",
       "source_name": "HR Dive",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": false,
       "category": "案例、报告与趋势",
-      "id": "92d8f630b573",
-      "title_zh": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
+      "id": "2aa03eb2c2bd",
+      "title_zh": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
       "summary_zh": "",
       "relevance": 0.5
     },
@@ -459,21 +474,6 @@
       "relevance": 0.5
     },
     {
-      "title": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
-      "url": "https://www.chieflearningofficer.com/2026/12/07/ceos-are-bullish-on-ais-potential-the-rest-of-the-company-not-so-much/",
-      "published_at": "2026-12-07T18:14:04+00:00",
-      "source_id": "clo",
-      "source_name": "Chief Learning Officer",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "f8cd180365a6",
-      "title_zh": "CEOs are bullish on AI’s potential. The rest of the company? Not so much.",
-      "summary_zh": "",
-      "relevance": 0.5
-    },
-    {
       "title": "Puerto Rico Supreme Court Holds that Employers May Challenge the Legality of State Insurance Fund Premium-Setting in Court",
       "url": "https://www.littler.com/news-analysis/asap/puerto-rico-supreme-court-holds-employers-may-challenge-legality-state-insurance",
       "published_at": "2026-12-09T20:24:34+00:00",
@@ -487,6 +487,36 @@
       "title_zh": "Puerto Rico Supreme Court Holds that Employers May Challenge the Legality of State Insurance Fund Premium-Setting in Court",
       "summary_zh": "",
       "relevance": 0.4
+    },
+    {
+      "title": "The leadership bench crisis may already be here",
+      "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
+      "published_at": "2026-12-15T16:33:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "组织与人才管理",
+      "id": "455c2fdcb671",
+      "title_zh": "The leadership bench crisis may already be here",
+      "summary_zh": "",
+      "relevance": 0.33
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "url": "https://aihot.news/daily/2026-12-15",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "764b0f650d5d",
+      "title_zh": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "summary_zh": "",
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -579,21 +609,6 @@
       "relevance": 0.2
     },
     {
-      "title": "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-      "url": "https://aihot.news/daily/2026-12-08",
-      "published_at": "2026-12-08T05:28:23+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "9839ed433ae8",
-      "title_zh": "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
-      "summary_zh": "",
-      "relevance": 0.2
-    },
-    {
       "title": "Mexico Increases the Minimum Wage for 2027",
       "url": "https://www.littler.com/news-analysis/asap/mexico-increases-minimum-wage-2027",
       "published_at": "2026-12-11T15:03:22+00:00",
@@ -605,21 +620,6 @@
       "category": "政策与劳动合规",
       "id": "552ea3dd72c7",
       "title_zh": "Mexico Increases the Minimum Wage for 2027",
-      "summary_zh": "",
-      "relevance": 0.2
-    },
-    {
-      "title": "FLSA Ruling Bolsters Challenges To Home Care Overtime Rule",
-      "url": "https://www.littler.com/press/external-publication/flsa-ruling-bolsters-challenges-home-care-overtime-rule",
-      "published_at": "2026-12-10T16:54:13+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "5e4fd4eb9768",
-      "title_zh": "FLSA Ruling Bolsters Challenges To Home Care Overtime Rule",
       "summary_zh": "",
       "relevance": 0.2
     }
