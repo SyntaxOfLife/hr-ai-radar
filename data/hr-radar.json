@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:51:35.741620+08:00",
+  "generated_at": "2026-12-19T12:42:39.085433+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -60,7 +60,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-13T00:00:00+00:00",
+        "published_at": "2026-12-14T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -88,19 +88,34 @@
         "relevance": 0.4
       },
       {
-        "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-        "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-        "published_at": "2026-12-15T21:40:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
+        "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
+        "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
+        "published_at": "2026-12-18T14:47:35+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": true,
         "category": "政策与劳动合规",
-        "id": "af1ee4f25178",
-        "title_zh": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+        "id": "92bc55c9f405",
+        "title_zh": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
         "summary_zh": "",
         "relevance": 0.31
+      },
+      {
+        "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+        "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+        "published_at": "2026-12-18T19:58:00+00:00",
+        "source_id": "hr_dive",
+        "source_name": "HR Dive",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "5e63a7d918d2",
+        "title_zh": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+        "summary_zh": "",
+        "relevance": 0.2
       }
     ],
     "AI 招聘与招聘工具": [],
@@ -153,7 +168,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-13T00:00:00+00:00",
+        "published_at": "2026-12-14T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -181,40 +196,9 @@
         "relevance": 0.33
       }
     ],
-    "学习发展与技能转型": [
-      {
-        "title": "Best HR Training Programs for Teams in 2026",
-        "url": "https://www.aihr.com/blog/best-hr-training-programs-for-teams/",
-        "published_at": "2026-12-11T12:25:17+00:00",
-        "source_id": "aihr",
-        "source_name": "AIHR",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "学习发展与技能转型",
-        "id": "d330812464c6",
-        "title_zh": "Best HR Training Programs for Teams in 2026",
-        "summary_zh": "",
-        "relevance": 0.73
-      }
-    ],
+    "学习发展与技能转型": [],
     "HR 产品与数字化": [],
     "案例、报告与趋势": [
-      {
-        "title": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
-        "url": "https://www.littler.com/news-analysis/asap/minnesota-supreme-court-sets-aside-mcdonnell-douglas-whistleblower-claims",
-        "published_at": "2026-12-11T15:26:39+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "4d59a54ce341",
-        "title_zh": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
-        "summary_zh": "",
-        "relevance": 0.6
-      },
       {
         "title": "Helping people unlearn old habits in the age of AI",
         "url": "https://www.chieflearningofficer.com/2026/12/16/helping-people-unlearn-old-habits-in-the-age-of-ai/",
@@ -229,6 +213,21 @@
         "title_zh": "Helping people unlearn old habits in the age of AI",
         "summary_zh": "",
         "relevance": 0.5
+      },
+      {
+        "title": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+        "url": "https://aihot.news/daily/2026-12-19",
+        "published_at": "2026-12-19T00:00:02+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "08390a4b36df",
+        "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+        "summary_zh": "",
+        "relevance": 0.2
       },
       {
         "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
@@ -416,7 +415,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-13T00:00:00+00:00",
+      "published_at": "2026-12-14T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -431,7 +430,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-13T00:00:00+00:00",
+      "published_at": "2026-12-14T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -442,36 +441,6 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
-    },
-    {
-      "title": "Best HR Training Programs for Teams in 2026",
-      "url": "https://www.aihr.com/blog/best-hr-training-programs-for-teams/",
-      "published_at": "2026-12-11T12:25:17+00:00",
-      "source_id": "aihr",
-      "source_name": "AIHR",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "学习发展与技能转型",
-      "id": "d330812464c6",
-      "title_zh": "Best HR Training Programs for Teams in 2026",
-      "summary_zh": "",
-      "relevance": 0.73
-    },
-    {
-      "title": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
-      "url": "https://www.littler.com/news-analysis/asap/minnesota-supreme-court-sets-aside-mcdonnell-douglas-whistleblower-claims",
-      "published_at": "2026-12-11T15:26:39+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "4d59a54ce341",
-      "title_zh": "Minnesota Supreme Court Sets Aside McDonnell Douglas for Whistleblower Claims at Summary Judgment",
-      "summary_zh": "",
-      "relevance": 0.6
     },
     {
       "title": "Helping people unlearn old habits in the age of AI",
@@ -519,19 +488,49 @@
       "relevance": 0.33
     },
     {
-      "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-      "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-      "published_at": "2026-12-15T21:40:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
+      "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
+      "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
+      "published_at": "2026-12-18T14:47:35+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": true,
       "category": "政策与劳动合规",
-      "id": "af1ee4f25178",
-      "title_zh": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+      "id": "92bc55c9f405",
+      "title_zh": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
       "summary_zh": "",
       "relevance": 0.31
+    },
+    {
+      "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+      "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+      "published_at": "2026-12-18T19:58:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "5e63a7d918d2",
+      "title_zh": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+      "summary_zh": "",
+      "relevance": 0.2
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "url": "https://aihot.news/daily/2026-12-19",
+      "published_at": "2026-12-19T00:00:02+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "08390a4b36df",
+      "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "summary_zh": "",
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
