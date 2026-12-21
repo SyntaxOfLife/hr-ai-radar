@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:31:14.155353+08:00",
+  "generated_at": "2026-12-21T12:57:45.208592+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -60,7 +60,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-15T00:00:00+00:00",
+        "published_at": "2026-12-16T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -168,7 +168,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-15T00:00:00+00:00",
+        "published_at": "2026-12-16T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -179,6 +179,21 @@
         "title_zh": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "summary_zh": "",
         "id": "3c2c2dfc96b7"
+      },
+      {
+        "title": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+        "url": "https://aihot.news/daily/2026-12-21",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": true,
+        "category": "组织与人才管理",
+        "id": "f1733e1f75b3",
+        "title_zh": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+        "summary_zh": "",
+        "relevance": 0.62
       },
       {
         "title": "25 Innovative HR Leaders and Thinkers To Know in 2026",
@@ -303,21 +318,6 @@
         "title_zh": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-        "url": "https://aihot.news/daily/2026-12-14",
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "30b2dca57263",
-        "title_zh": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ]
   },
@@ -415,7 +415,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_at": "2026-12-16T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -430,7 +430,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_at": "2026-12-16T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -441,6 +441,21 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "url": "https://aihot.news/daily/2026-12-21",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": true,
+      "category": "组织与人才管理",
+      "id": "f1733e1f75b3",
+      "title_zh": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "summary_zh": "",
+      "relevance": 0.62
     },
     {
       "title": "Helping people unlearn old habits in the age of AI",
@@ -604,21 +619,6 @@
       "category": "案例、报告与趋势",
       "id": "764b0f650d5d",
       "title_zh": "AIHOT 日报 · 2026-12-15 — OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
-      "summary_zh": "",
-      "relevance": 0.2
-    },
-    {
-      "title": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-      "url": "https://aihot.news/daily/2026-12-14",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "30b2dca57263",
-      "title_zh": "AIHOT 日报 · 2026-12-14 — 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
       "summary_zh": "",
       "relevance": 0.2
     }
