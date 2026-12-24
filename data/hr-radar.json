@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:37:27.176124+08:00",
+  "generated_at": "2026-12-24T13:40:34.883982+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -13,39 +13,24 @@
   "items_by_category": {
     "政策与劳动合规": [
       {
-        "title": "New Jersey Court Holds EFAA Can Bar Arbitration of Retaliation Claims Brought by Employees Who Were Not Harassed",
-        "url": "https://www.littler.com/news-analysis/asap/new-jersey-court-holds-efaa-can-bar-arbitration-retaliation-claims-brought",
-        "published_at": "2026-12-16T21:27:21+00:00",
+        "title": "Minn. Judge Nixes Contractor Test, Paid Leave Changes",
+        "url": "https://www.littler.com/press/news/minn-judge-nixes-contractor-test-paid-leave-changes",
+        "published_at": "2026-12-23T16:51:51+00:00",
         "source_id": "littler",
         "source_name": "Littler",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": true,
         "category": "政策与劳动合规",
-        "id": "694890b6cea7",
-        "title_zh": "New Jersey Court Holds EFAA Can Bar Arbitration of Retaliation Claims Brought by Employees Who Were Not Harassed",
-        "summary_zh": "",
-        "relevance": 0.77
-      },
-      {
-        "title": "New DOL Rule Increases Prevailing Wages for Foreign Workers Starting Feb. 9, 2027",
-        "url": "https://www.littler.com/news-analysis/asap/new-dol-rule-increases-prevailing-wages-foreign-workers-starting-feb-9-2027",
-        "published_at": "2026-12-16T20:57:37+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "5e27f8d4693f",
-        "title_zh": "New DOL Rule Increases Prevailing Wages for Foreign Workers Starting Feb. 9, 2027",
+        "id": "ebb7e1301c95",
+        "title_zh": "Minn. Judge Nixes Contractor Test, Paid Leave Changes",
         "summary_zh": "",
         "relevance": 0.77
       },
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-18T00:00:00+00:00",
+        "published_at": "2026-12-19T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -73,21 +58,6 @@
         "relevance": 0.4
       },
       {
-        "title": "Texas judge rules OSHA walkaround rule unlawful",
-        "url": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
-        "published_at": "2026-12-21T16:52:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "政策与劳动合规",
-        "id": "8a39f66e9056",
-        "title_zh": "Texas judge rules OSHA walkaround rule unlawful",
-        "summary_zh": "",
-        "relevance": 0.33
-      },
-      {
         "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
         "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
         "published_at": "2026-12-18T14:47:35+00:00",
@@ -103,17 +73,17 @@
         "relevance": 0.31
       },
       {
-        "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
-        "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
-        "published_at": "2026-12-18T19:58:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
+        "title": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
+        "url": "https://www.littler.com/news-analysis/asap/minnesota-court-strikes-down-worker-misclassification-pfml-and-esst-amendments",
+        "published_at": "2026-12-23T21:57:43+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": false,
         "category": "政策与劳动合规",
-        "id": "5e63a7d918d2",
-        "title_zh": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+        "id": "e8c1ec785c41",
+        "title_zh": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
         "summary_zh": "",
         "relevance": 0.2
       }
@@ -138,7 +108,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-18T00:00:00+00:00",
+        "published_at": "2026-12-19T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -198,21 +168,6 @@
         "relevance": 0.77
       },
       {
-        "title": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
-        "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
-        "published_at": "2026-12-21T16:52:00+00:00",
-        "source_id": "hr_dive",
-        "source_name": "HR Dive",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "学习发展与技能转型",
-        "id": "4d82f4b51807",
-        "title_zh": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
-        "summary_zh": "",
-        "relevance": 0.73
-      },
-      {
         "title": "Hold the mud pie: What L&D leaders should stop serving in 2027",
         "url": "https://www.chieflearningofficer.com/2026/12/21/hold-the-mud-pie-what-ld-leaders-should-stop-serving-in-2027/",
         "published_at": "2026-12-21T07:00:00+00:00",
@@ -231,6 +186,21 @@
     "HR 产品与数字化": [],
     "案例、报告与趋势": [
       {
+        "title": "State AI Compliance Patchwork Grew More Complex In 2026",
+        "url": "https://www.littler.com/press/news/state-ai-compliance-patchwork-grew-more-complex-2026",
+        "published_at": "2026-12-23T16:43:02+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "0e5e7083affd",
+        "title_zh": "State AI Compliance Patchwork Grew More Complex In 2026",
+        "summary_zh": "",
+        "relevance": 0.6
+      },
+      {
         "title": "From Retail to the Drive-Thru: Los Angeles Enacts Fair Workweek Requirements for Fast-Food Restaurants",
         "url": "https://www.littler.com/news-analysis/asap/retail-drive-thru-los-angeles-enacts-fair-workweek-requirements-fast-food",
         "published_at": "2026-12-22T18:40:34+00:00",
@@ -246,19 +216,34 @@
         "relevance": 0.6
       },
       {
-        "title": "Helping people unlearn old habits in the age of AI",
-        "url": "https://www.chieflearningofficer.com/2026/12/16/helping-people-unlearn-old-habits-in-the-age-of-ai/",
-        "published_at": "2026-12-16T07:00:00+00:00",
-        "source_id": "clo",
-        "source_name": "Chief Learning Officer",
+        "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+        "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+        "published_at": "2026-12-23T15:40:00+00:00",
+        "source_id": "hr_dive",
+        "source_name": "HR Dive",
         "source_region": "全球",
         "source_level": "行业媒体",
         "is_ai_hr": false,
         "category": "案例、报告与趋势",
-        "id": "e3f6e24ef903",
-        "title_zh": "Helping people unlearn old habits in the age of AI",
+        "id": "af3b3c9d3d25",
+        "title_zh": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
         "summary_zh": "",
         "relevance": 0.5
+      },
+      {
+        "title": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+        "url": "https://aihot.news/daily/2026-12-24",
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "637fbc726aaa",
+        "title_zh": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+        "summary_zh": "",
+        "relevance": 0.2
       },
       {
         "title": "AIHOT 日报 · 2026-12-23 — Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
@@ -319,6 +304,21 @@
         "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
         "summary_zh": "",
         "relevance": 0.2
+      },
+      {
+        "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+        "url": "https://aihot.news/daily/2026-12-18",
+        "published_at": "2026-12-18T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "2239b350a891",
+        "title_zh": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+        "summary_zh": "",
+        "relevance": 0.2
       }
     ]
   },
@@ -354,39 +354,24 @@
       "relevance": 0.77
     },
     {
-      "title": "New Jersey Court Holds EFAA Can Bar Arbitration of Retaliation Claims Brought by Employees Who Were Not Harassed",
-      "url": "https://www.littler.com/news-analysis/asap/new-jersey-court-holds-efaa-can-bar-arbitration-retaliation-claims-brought",
-      "published_at": "2026-12-16T21:27:21+00:00",
+      "title": "Minn. Judge Nixes Contractor Test, Paid Leave Changes",
+      "url": "https://www.littler.com/press/news/minn-judge-nixes-contractor-test-paid-leave-changes",
+      "published_at": "2026-12-23T16:51:51+00:00",
       "source_id": "littler",
       "source_name": "Littler",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": true,
       "category": "政策与劳动合规",
-      "id": "694890b6cea7",
-      "title_zh": "New Jersey Court Holds EFAA Can Bar Arbitration of Retaliation Claims Brought by Employees Who Were Not Harassed",
-      "summary_zh": "",
-      "relevance": 0.77
-    },
-    {
-      "title": "New DOL Rule Increases Prevailing Wages for Foreign Workers Starting Feb. 9, 2027",
-      "url": "https://www.littler.com/news-analysis/asap/new-dol-rule-increases-prevailing-wages-foreign-workers-starting-feb-9-2027",
-      "published_at": "2026-12-16T20:57:37+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "5e27f8d4693f",
-      "title_zh": "New DOL Rule Increases Prevailing Wages for Foreign Workers Starting Feb. 9, 2027",
+      "id": "ebb7e1301c95",
+      "title_zh": "Minn. Judge Nixes Contractor Test, Paid Leave Changes",
       "summary_zh": "",
       "relevance": 0.77
     },
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_at": "2026-12-19T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -401,7 +386,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_at": "2026-12-19T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -412,21 +397,6 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
-    },
-    {
-      "title": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
-      "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
-      "published_at": "2026-12-21T16:52:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "学习发展与技能转型",
-      "id": "4d82f4b51807",
-      "title_zh": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
-      "summary_zh": "",
-      "relevance": 0.73
     },
     {
       "title": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
@@ -444,6 +414,21 @@
       "relevance": 0.62
     },
     {
+      "title": "State AI Compliance Patchwork Grew More Complex In 2026",
+      "url": "https://www.littler.com/press/news/state-ai-compliance-patchwork-grew-more-complex-2026",
+      "published_at": "2026-12-23T16:43:02+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "0e5e7083affd",
+      "title_zh": "State AI Compliance Patchwork Grew More Complex In 2026",
+      "summary_zh": "",
+      "relevance": 0.6
+    },
+    {
       "title": "From Retail to the Drive-Thru: Los Angeles Enacts Fair Workweek Requirements for Fast-Food Restaurants",
       "url": "https://www.littler.com/news-analysis/asap/retail-drive-thru-los-angeles-enacts-fair-workweek-requirements-fast-food",
       "published_at": "2026-12-22T18:40:34+00:00",
@@ -457,6 +442,21 @@
       "title_zh": "From Retail to the Drive-Thru: Los Angeles Enacts Fair Workweek Requirements for Fast-Food Restaurants",
       "summary_zh": "",
       "relevance": 0.6
+    },
+    {
+      "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+      "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+      "published_at": "2026-12-23T15:40:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "af3b3c9d3d25",
+      "title_zh": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+      "summary_zh": "",
+      "relevance": 0.5
     },
     {
       "title": "Hold the mud pie: What L&D leaders should stop serving in 2027",
@@ -474,21 +474,6 @@
       "relevance": 0.5
     },
     {
-      "title": "Helping people unlearn old habits in the age of AI",
-      "url": "https://www.chieflearningofficer.com/2026/12/16/helping-people-unlearn-old-habits-in-the-age-of-ai/",
-      "published_at": "2026-12-16T07:00:00+00:00",
-      "source_id": "clo",
-      "source_name": "Chief Learning Officer",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "e3f6e24ef903",
-      "title_zh": "Helping people unlearn old habits in the age of AI",
-      "summary_zh": "",
-      "relevance": 0.5
-    },
-    {
       "title": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
       "url": "https://www.littler.com/news-analysis/asap/oshas-walkaround-rule-hits-roadblock-federal-court-invalidates-2024-regulation",
       "published_at": "2026-12-17T21:50:48+00:00",
@@ -502,21 +487,6 @@
       "title_zh": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
       "summary_zh": "",
       "relevance": 0.4
-    },
-    {
-      "title": "Texas judge rules OSHA walkaround rule unlawful",
-      "url": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
-      "published_at": "2026-12-21T16:52:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "8a39f66e9056",
-      "title_zh": "Texas judge rules OSHA walkaround rule unlawful",
-      "summary_zh": "",
-      "relevance": 0.33
     },
     {
       "title": "25 Innovative HR Leaders and Thinkers To Know in 2026",
@@ -549,17 +519,17 @@
       "relevance": 0.31
     },
     {
-      "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
-      "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
-      "published_at": "2026-12-18T19:58:00+00:00",
-      "source_id": "hr_dive",
-      "source_name": "HR Dive",
+      "title": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "url": "https://aihot.news/daily/2026-12-24",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
       "source_region": "全球",
-      "source_level": "行业媒体",
+      "source_level": "AI垂直源",
       "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "5e63a7d918d2",
-      "title_zh": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+      "category": "案例、报告与趋势",
+      "id": "637fbc726aaa",
+      "title_zh": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
       "summary_zh": "",
       "relevance": 0.2
     },
@@ -620,6 +590,36 @@
       "category": "案例、报告与趋势",
       "id": "08390a4b36df",
       "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "summary_zh": "",
+      "relevance": 0.2
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "url": "https://aihot.news/daily/2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "2239b350a891",
+      "title_zh": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "summary_zh": "",
+      "relevance": 0.2
+    },
+    {
+      "title": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
+      "url": "https://www.littler.com/news-analysis/asap/minnesota-court-strikes-down-worker-misclassification-pfml-and-esst-amendments",
+      "published_at": "2026-12-23T21:57:43+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "e8c1ec785c41",
+      "title_zh": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
       "summary_zh": "",
       "relevance": 0.2
     }
