@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:40:34.883982+08:00",
+  "generated_at": "2026-12-25T13:29:34.249312+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -12,6 +12,36 @@
   ],
   "items_by_category": {
     "政策与劳动合规": [
+      {
+        "title": "Attorneys turn AI training points into dollars for legal aid through new program",
+        "url": "https://www.littler.com/press/news/attorneys-turn-ai-training-points-dollars-legal-aid-through-new-program",
+        "published_at": "2026-12-24T19:51:56+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": true,
+        "category": "政策与劳动合规",
+        "id": "5debffc7a208",
+        "title_zh": "Attorneys turn AI training points into dollars for legal aid through new program",
+        "summary_zh": "",
+        "relevance": 0.85
+      },
+      {
+        "title": "Smart glasses at work: A Littler attorney explains the legal limits",
+        "url": "https://www.littler.com/press/news/smart-glasses-work-littler-attorney-explains-legal-limits",
+        "published_at": "2026-12-24T19:54:01+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": true,
+        "category": "政策与劳动合规",
+        "id": "423d278a355c",
+        "title_zh": "Smart glasses at work: A Littler attorney explains the legal limits",
+        "summary_zh": "",
+        "relevance": 0.77
+      },
       {
         "title": "Minn. Judge Nixes Contractor Test, Paid Leave Changes",
         "url": "https://www.littler.com/press/news/minn-judge-nixes-contractor-test-paid-leave-changes",
@@ -30,7 +60,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-19T00:00:00+00:00",
+        "published_at": "2026-12-20T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -41,21 +71,6 @@
         "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "summary_zh": "",
         "id": "c79ea307e6b8"
-      },
-      {
-        "title": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
-        "url": "https://www.littler.com/news-analysis/asap/oshas-walkaround-rule-hits-roadblock-federal-court-invalidates-2024-regulation",
-        "published_at": "2026-12-17T21:50:48+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "政策与劳动合规",
-        "id": "db31cdb5eab4",
-        "title_zh": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
-        "summary_zh": "",
-        "relevance": 0.4
       },
       {
         "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
@@ -86,29 +101,29 @@
         "title_zh": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
         "summary_zh": "",
         "relevance": 0.2
+      },
+      {
+        "title": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
+        "url": "https://www.littler.com/press/news/these-are-new-california-laws-workplace-including-no-robo-bosses-and-bossware",
+        "published_at": "2026-12-23T16:54:20+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "9f3e558f1bad",
+        "title_zh": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
+        "summary_zh": "",
+        "relevance": 0.2
       }
     ],
     "AI 招聘与招聘工具": [],
     "组织与人才管理": [
       {
-        "title": "Best Courses for HR Leaders: 8 Options for Strategy and AI Transformation",
-        "url": "https://www.aihr.com/blog/best-courses-for-hr-leaders/",
-        "published_at": "2026-12-17T10:50:26+00:00",
-        "source_id": "aihr",
-        "source_name": "AIHR",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "组织与人才管理",
-        "id": "10f2a6b4cca4",
-        "title_zh": "Best Courses for HR Leaders: 8 Options for Strategy and AI Transformation",
-        "summary_zh": "",
-        "relevance": 0.77
-      },
-      {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-19T00:00:00+00:00",
+        "published_at": "2026-12-20T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -134,21 +149,6 @@
         "title_zh": "AIHOT 日报 · 2026-12-21 — OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
         "summary_zh": "",
         "relevance": 0.62
-      },
-      {
-        "title": "25 Innovative HR Leaders and Thinkers To Know in 2026",
-        "url": "https://www.aihr.com/blog/innovative-hr-leaders/",
-        "published_at": "2026-12-17T13:25:55+00:00",
-        "source_id": "aihr",
-        "source_name": "AIHR",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "组织与人才管理",
-        "id": "a16f7b5e62aa",
-        "title_zh": "25 Innovative HR Leaders and Thinkers To Know in 2026",
-        "summary_zh": "",
-        "relevance": 0.33
       }
     ],
     "学习发展与技能转型": [
@@ -231,6 +231,21 @@
         "relevance": 0.5
       },
       {
+        "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+        "url": "https://aihot.news/daily/2026-12-25",
+        "published_at": "2026-12-25T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "b0c848d2993b",
+        "title_zh": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+        "summary_zh": "",
+        "relevance": 0.2
+      },
+      {
         "title": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
         "url": "https://aihot.news/daily/2026-12-24",
         "published_at": "2026-12-24T00:00:00+00:00",
@@ -304,25 +319,25 @@
         "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-        "url": "https://aihot.news/daily/2026-12-18",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "2239b350a891",
-        "title_zh": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ]
   },
   "all_items": [
+    {
+      "title": "Attorneys turn AI training points into dollars for legal aid through new program",
+      "url": "https://www.littler.com/press/news/attorneys-turn-ai-training-points-dollars-legal-aid-through-new-program",
+      "published_at": "2026-12-24T19:51:56+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": true,
+      "category": "政策与劳动合规",
+      "id": "5debffc7a208",
+      "title_zh": "Attorneys turn AI training points into dollars for legal aid through new program",
+      "summary_zh": "",
+      "relevance": 0.85
+    },
     {
       "title": "2026 AIHR Wrapped: Helping HR Build The Skills to Shape The Future of Work",
       "url": "https://www.aihr.com/blog/2026-at-aihr/",
@@ -339,17 +354,17 @@
       "relevance": 0.77
     },
     {
-      "title": "Best Courses for HR Leaders: 8 Options for Strategy and AI Transformation",
-      "url": "https://www.aihr.com/blog/best-courses-for-hr-leaders/",
-      "published_at": "2026-12-17T10:50:26+00:00",
-      "source_id": "aihr",
-      "source_name": "AIHR",
+      "title": "Smart glasses at work: A Littler attorney explains the legal limits",
+      "url": "https://www.littler.com/press/news/smart-glasses-work-littler-attorney-explains-legal-limits",
+      "published_at": "2026-12-24T19:54:01+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
       "source_region": "全球",
       "source_level": "行业媒体",
       "is_ai_hr": true,
-      "category": "组织与人才管理",
-      "id": "10f2a6b4cca4",
-      "title_zh": "Best Courses for HR Leaders: 8 Options for Strategy and AI Transformation",
+      "category": "政策与劳动合规",
+      "id": "423d278a355c",
+      "title_zh": "Smart glasses at work: A Littler attorney explains the legal limits",
       "summary_zh": "",
       "relevance": 0.77
     },
@@ -371,7 +386,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-19T00:00:00+00:00",
+      "published_at": "2026-12-20T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -386,7 +401,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-19T00:00:00+00:00",
+      "published_at": "2026-12-20T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -474,36 +489,6 @@
       "relevance": 0.5
     },
     {
-      "title": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
-      "url": "https://www.littler.com/news-analysis/asap/oshas-walkaround-rule-hits-roadblock-federal-court-invalidates-2024-regulation",
-      "published_at": "2026-12-17T21:50:48+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "政策与劳动合规",
-      "id": "db31cdb5eab4",
-      "title_zh": "OSHA’s Walkaround Rule Hits a Roadblock: Federal Court Invalidates 2024 Regulation",
-      "summary_zh": "",
-      "relevance": 0.4
-    },
-    {
-      "title": "25 Innovative HR Leaders and Thinkers To Know in 2026",
-      "url": "https://www.aihr.com/blog/innovative-hr-leaders/",
-      "published_at": "2026-12-17T13:25:55+00:00",
-      "source_id": "aihr",
-      "source_name": "AIHR",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "组织与人才管理",
-      "id": "a16f7b5e62aa",
-      "title_zh": "25 Innovative HR Leaders and Thinkers To Know in 2026",
-      "summary_zh": "",
-      "relevance": 0.33
-    },
-    {
       "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
       "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
       "published_at": "2026-12-18T14:47:35+00:00",
@@ -517,6 +502,21 @@
       "title_zh": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
       "summary_zh": "",
       "relevance": 0.31
+    },
+    {
+      "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "url": "https://aihot.news/daily/2026-12-25",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
+      "source_region": "全球",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "b0c848d2993b",
+      "title_zh": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "summary_zh": "",
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-12-24 — OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
@@ -594,21 +594,6 @@
       "relevance": 0.2
     },
     {
-      "title": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "url": "https://aihot.news/daily/2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "2239b350a891",
-      "title_zh": "AIHOT 日报 · 2026-12-18 — Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "summary_zh": "",
-      "relevance": 0.2
-    },
-    {
       "title": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
       "url": "https://www.littler.com/news-analysis/asap/minnesota-court-strikes-down-worker-misclassification-pfml-and-esst-amendments",
       "published_at": "2026-12-23T21:57:43+00:00",
@@ -620,6 +605,21 @@
       "category": "政策与劳动合规",
       "id": "e8c1ec785c41",
       "title_zh": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
+      "summary_zh": "",
+      "relevance": 0.2
+    },
+    {
+      "title": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
+      "url": "https://www.littler.com/press/news/these-are-new-california-laws-workplace-including-no-robo-bosses-and-bossware",
+      "published_at": "2026-12-23T16:54:20+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "9f3e558f1bad",
+      "title_zh": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
       "summary_zh": "",
       "relevance": 0.2
     }
