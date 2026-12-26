@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:29:34.249312+08:00",
+  "generated_at": "2026-12-26T13:25:49.498943+08:00",
   "name": "HR × AI 资讯台",
   "total_count": 20,
   "categories": [
@@ -60,7 +60,7 @@
       {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-20T00:00:00+00:00",
+        "published_at": "2026-12-21T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -71,21 +71,6 @@
         "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "summary_zh": "",
         "id": "c79ea307e6b8"
-      },
-      {
-        "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
-        "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
-        "published_at": "2026-12-18T14:47:35+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "92bc55c9f405",
-        "title_zh": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
-        "summary_zh": "",
-        "relevance": 0.31
       },
       {
         "title": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
@@ -116,6 +101,21 @@
         "title_zh": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
         "summary_zh": "",
         "relevance": 0.2
+      },
+      {
+        "title": "Latin America Labor Reforms Weave Complex Web for Lawyers",
+        "url": "https://www.littler.com/press/news/latin-america-labor-reforms-weave-complex-web-lawyers",
+        "published_at": "2026-12-23T16:49:42+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "政策与劳动合规",
+        "id": "15c6acd5bf6a",
+        "title_zh": "Latin America Labor Reforms Weave Complex Web for Lawyers",
+        "summary_zh": "",
+        "relevance": 0.2
       }
     ],
     "AI 招聘与招聘工具": [],
@@ -123,7 +123,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-20T00:00:00+00:00",
+        "published_at": "2026-12-21T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -231,6 +231,21 @@
         "relevance": 0.5
       },
       {
+        "title": "AIHOT 日报 · 2026-12-26 — 《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+        "url": "https://aihot.news/daily/2026-12-26",
+        "published_at": "2026-12-26T00:00:00+00:00",
+        "source_id": "aihot",
+        "source_name": "AIHOT",
+        "source_region": "全球",
+        "source_level": "AI垂直源",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "320d9739a6bf",
+        "title_zh": "AIHOT 日报 · 2026-12-26 — 《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+        "summary_zh": "",
+        "relevance": 0.2
+      },
+      {
         "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
         "url": "https://aihot.news/daily/2026-12-25",
         "published_at": "2026-12-25T00:00:00+00:00",
@@ -304,21 +319,6 @@
         "title_zh": "AIHOT 日报 · 2026-12-20 — Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
         "summary_zh": "",
         "relevance": 0.2
-      },
-      {
-        "title": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-        "url": "https://aihot.news/daily/2026-12-19",
-        "published_at": "2026-12-19T00:00:02+00:00",
-        "source_id": "aihot",
-        "source_name": "AIHOT",
-        "source_region": "全球",
-        "source_level": "AI垂直源",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "08390a4b36df",
-        "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-        "summary_zh": "",
-        "relevance": 0.2
       }
     ]
   },
@@ -386,7 +386,7 @@
     {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-20T00:00:00+00:00",
+      "published_at": "2026-12-21T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -401,7 +401,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-20T00:00:00+00:00",
+      "published_at": "2026-12-21T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -489,19 +489,19 @@
       "relevance": 0.5
     },
     {
-      "title": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
-      "url": "https://www.littler.com/news-analysis/asap/california-court-expands-efaas-reach-gender-and-pregnancy-based-harassment",
-      "published_at": "2026-12-18T14:47:35+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
+      "title": "AIHOT 日报 · 2026-12-26 — 《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+      "url": "https://aihot.news/daily/2026-12-26",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "source_id": "aihot",
+      "source_name": "AIHOT",
       "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "92bc55c9f405",
-      "title_zh": "California Court Expands EFAA’s Reach to Gender- and Pregnancy-Based Harassment Claims",
+      "source_level": "AI垂直源",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "320d9739a6bf",
+      "title_zh": "AIHOT 日报 · 2026-12-26 — 《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
       "summary_zh": "",
-      "relevance": 0.31
+      "relevance": 0.2
     },
     {
       "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
@@ -579,21 +579,6 @@
       "relevance": 0.2
     },
     {
-      "title": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "url": "https://aihot.news/daily/2026-12-19",
-      "published_at": "2026-12-19T00:00:02+00:00",
-      "source_id": "aihot",
-      "source_name": "AIHOT",
-      "source_region": "全球",
-      "source_level": "AI垂直源",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "08390a4b36df",
-      "title_zh": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "summary_zh": "",
-      "relevance": 0.2
-    },
-    {
       "title": "Minnesota Court Strikes Down Worker Misclassification, PFML and ESST Amendments from the 2024 Omnibus Bill",
       "url": "https://www.littler.com/news-analysis/asap/minnesota-court-strikes-down-worker-misclassification-pfml-and-esst-amendments",
       "published_at": "2026-12-23T21:57:43+00:00",
@@ -620,6 +605,21 @@
       "category": "政策与劳动合规",
       "id": "9f3e558f1bad",
       "title_zh": "These are new California Laws for the workplace, including ‘No Robo Bosses’ and ‘bossware’ protections",
+      "summary_zh": "",
+      "relevance": 0.2
+    },
+    {
+      "title": "Latin America Labor Reforms Weave Complex Web for Lawyers",
+      "url": "https://www.littler.com/press/news/latin-america-labor-reforms-weave-complex-web-lawyers",
+      "published_at": "2026-12-23T16:49:42+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "政策与劳动合规",
+      "id": "15c6acd5bf6a",
+      "title_zh": "Latin America Labor Reforms Weave Complex Web for Lawyers",
       "summary_zh": "",
       "relevance": 0.2
     }
