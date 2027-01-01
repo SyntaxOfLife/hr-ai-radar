@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T13:49:47.187111+08:00",
+  "generated_at": "2027-01-01T14:12:04.925883+08:00",
   "name": "HR × AI 资讯台",
-  "total_count": 16,
+  "total_count": 12,
   "categories": [
     "政策与劳动合规",
     "AI 招聘与招聘工具",
@@ -12,21 +12,6 @@
   ],
   "items_by_category": {
     "政策与劳动合规": [
-      {
-        "title": "Attorneys turn AI training points into dollars for legal aid through new program",
-        "url": "https://www.littler.com/press/news/attorneys-turn-ai-training-points-dollars-legal-aid-through-new-program",
-        "published_at": "2026-12-24T19:51:56+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "5debffc7a208",
-        "title_zh": "Attorneys turn AI training points into dollars for legal aid through new program",
-        "summary_zh": "",
-        "relevance": 0.85
-      },
       {
         "title": "It’s All in the FAMLI: What Maryland Employers Need to Know to Help Navigate Paid Leave Implementation",
         "url": "https://www.littler.com/news-analysis/asap/its-all-famli-what-maryland-employers-need-know-help-navigate-paid-leave",
@@ -43,24 +28,9 @@
         "relevance": 0.77
       },
       {
-        "title": "Smart glasses at work: A Littler attorney explains the legal limits",
-        "url": "https://www.littler.com/press/news/smart-glasses-work-littler-attorney-explains-legal-limits",
-        "published_at": "2026-12-24T19:54:01+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": true,
-        "category": "政策与劳动合规",
-        "id": "423d278a355c",
-        "title_zh": "Smart glasses at work: A Littler attorney explains the legal limits",
-        "summary_zh": "",
-        "relevance": 0.77
-      },
-      {
         "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
         "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-        "published_at": "2026-12-26T00:00:00+00:00",
+        "published_at": "2026-12-27T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "劳动法库",
         "source_region": "中国",
@@ -108,7 +78,7 @@
       {
         "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
         "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-        "published_at": "2026-12-26T00:00:00+00:00",
+        "published_at": "2026-12-27T00:00:00+00:00",
         "source_id": "manual",
         "source_name": "公众号精选",
         "source_region": "中国",
@@ -125,6 +95,21 @@
     "HR 产品与数字化": [],
     "案例、报告与趋势": [
       {
+        "title": "UK Supreme Court Clarifies Extent of Whistleblowing Detriment Claims",
+        "url": "https://www.littler.com/news-analysis/asap/uk-supreme-court-clarifies-extent-whistleblowing-detriment-claims",
+        "published_at": "2026-12-31T14:59:35+00:00",
+        "source_id": "littler",
+        "source_name": "Littler",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "2680dea7fe9c",
+        "title_zh": "UK Supreme Court Clarifies Extent of Whistleblowing Detriment Claims",
+        "summary_zh": "",
+        "relevance": 0.6
+      },
+      {
         "title": "Amended Illinois Jury Act will force certain employers to compensate their employees for jury duty",
         "url": "https://www.littler.com/press/news/amended-illinois-jury-act-will-force-certain-employers-compensate-their-employees-jury",
         "published_at": "2026-12-29T21:04:12+00:00",
@@ -140,6 +125,21 @@
         "relevance": 0.6
       },
       {
+        "title": "ICIMS has been down for weeks. What should HR do now?",
+        "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+        "published_at": "2026-12-31T15:12:00+00:00",
+        "source_id": "hr_dive",
+        "source_name": "HR Dive",
+        "source_region": "全球",
+        "source_level": "行业媒体",
+        "is_ai_hr": false,
+        "category": "案例、报告与趋势",
+        "id": "d6412bc87b32",
+        "title_zh": "ICIMS has been down for weeks. What should HR do now?",
+        "summary_zh": "",
+        "relevance": 0.0
+      },
+      {
         "title": "18 Best Pre-Employment Assessment Tools To Hire the Right Candidates in 2026",
         "url": "https://www.aihr.com/blog/top-pre-employment-assessment-tools/",
         "published_at": "2026-12-30T10:14:20+00:00",
@@ -151,21 +151,6 @@
         "category": "案例、报告与趋势",
         "id": "cd16e25e40c3",
         "title_zh": "18 Best Pre-Employment Assessment Tools To Hire the Right Candidates in 2026",
-        "summary_zh": "",
-        "relevance": 0.0
-      },
-      {
-        "title": "Helping employees navigate change without emotional hijack",
-        "url": "https://hrzone.com/helping-employees-navigate-change-without-emotional-hijack/",
-        "published_at": "2026-12-24T08:00:00+00:00",
-        "source_id": "hrzone",
-        "source_name": "HRZone",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "ab5dbcdd0e1e",
-        "title_zh": "Helping employees navigate change without emotional hijack",
         "summary_zh": "",
         "relevance": 0.0
       },
@@ -213,70 +198,10 @@
         "title_zh": "Workers could see an extra paycheck in 2026. What to know",
         "summary_zh": "",
         "relevance": 0.0
-      },
-      {
-        "title": "3 of Colorado's Biggest Cases in 2026",
-        "url": "https://www.littler.com/press/news/3-colorados-biggest-cases-2026",
-        "published_at": "2026-12-24T19:55:51+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "9f4bae34742c",
-        "title_zh": "3 of Colorado's Biggest Cases in 2026",
-        "summary_zh": "",
-        "relevance": 0.0
-      },
-      {
-        "title": "3 Major Wage & Hour Developments of 2026",
-        "url": "https://www.littler.com/press/news/3-major-wage-hour-developments-2026",
-        "published_at": "2026-12-24T19:49:39+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "2149a7c4a486",
-        "title_zh": "3 Major Wage & Hour Developments of 2026",
-        "summary_zh": "",
-        "relevance": 0.0
-      },
-      {
-        "title": "Punching In: Married Workers' Combined Leave Comes to an End",
-        "url": "https://www.littler.com/press/news/punching-married-workers-combined-leave-comes-end",
-        "published_at": "2026-12-24T19:43:54+00:00",
-        "source_id": "littler",
-        "source_name": "Littler",
-        "source_region": "全球",
-        "source_level": "行业媒体",
-        "is_ai_hr": false,
-        "category": "案例、报告与趋势",
-        "id": "41f86ec253e7",
-        "title_zh": "Punching In: Married Workers' Combined Leave Comes to an End",
-        "summary_zh": "",
-        "relevance": 0.0
       }
     ]
   },
   "all_items": [
-    {
-      "title": "Attorneys turn AI training points into dollars for legal aid through new program",
-      "url": "https://www.littler.com/press/news/attorneys-turn-ai-training-points-dollars-legal-aid-through-new-program",
-      "published_at": "2026-12-24T19:51:56+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "5debffc7a208",
-      "title_zh": "Attorneys turn AI training points into dollars for legal aid through new program",
-      "summary_zh": "",
-      "relevance": 0.85
-    },
     {
       "title": "It’s All in the FAMLI: What Maryland Employers Need to Know to Help Navigate Paid Leave Implementation",
       "url": "https://www.littler.com/news-analysis/asap/its-all-famli-what-maryland-employers-need-know-help-navigate-paid-leave",
@@ -293,24 +218,9 @@
       "relevance": 0.77
     },
     {
-      "title": "Smart glasses at work: A Littler attorney explains the legal limits",
-      "url": "https://www.littler.com/press/news/smart-glasses-work-littler-attorney-explains-legal-limits",
-      "published_at": "2026-12-24T19:54:01+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": true,
-      "category": "政策与劳动合规",
-      "id": "423d278a355c",
-      "title_zh": "Smart glasses at work: A Littler attorney explains the legal limits",
-      "summary_zh": "",
-      "relevance": 0.77
-    },
-    {
       "title": "智能体驱动型组织：AI如何重写人力资源的底层逻辑？",
       "url": "https://mp.weixin.qq.com/s/55HbjYiMCtOPEl5ChnsulQ",
-      "published_at": "2026-12-26T00:00:00+00:00",
+      "published_at": "2026-12-27T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "公众号精选",
       "source_region": "中国",
@@ -325,7 +235,7 @@
     {
       "title": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "url": "https://mp.weixin.qq.com/s/jLWxsX5JMuE7FX4NVrcIVg",
-      "published_at": "2026-12-26T00:00:00+00:00",
+      "published_at": "2026-12-27T00:00:00+00:00",
       "source_id": "manual",
       "source_name": "劳动法库",
       "source_region": "中国",
@@ -336,6 +246,21 @@
       "title_zh": "离职后主张2年前的未休年休假工资，超过仲裁时效吗？二审改判！",
       "summary_zh": "",
       "id": "c79ea307e6b8"
+    },
+    {
+      "title": "UK Supreme Court Clarifies Extent of Whistleblowing Detriment Claims",
+      "url": "https://www.littler.com/news-analysis/asap/uk-supreme-court-clarifies-extent-whistleblowing-detriment-claims",
+      "published_at": "2026-12-31T14:59:35+00:00",
+      "source_id": "littler",
+      "source_name": "Littler",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "2680dea7fe9c",
+      "title_zh": "UK Supreme Court Clarifies Extent of Whistleblowing Detriment Claims",
+      "summary_zh": "",
+      "relevance": 0.6
     },
     {
       "title": "Amended Illinois Jury Act will force certain employers to compensate their employees for jury duty",
@@ -383,6 +308,21 @@
       "relevance": 0.17
     },
     {
+      "title": "ICIMS has been down for weeks. What should HR do now?",
+      "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+      "published_at": "2026-12-31T15:12:00+00:00",
+      "source_id": "hr_dive",
+      "source_name": "HR Dive",
+      "source_region": "全球",
+      "source_level": "行业媒体",
+      "is_ai_hr": false,
+      "category": "案例、报告与趋势",
+      "id": "d6412bc87b32",
+      "title_zh": "ICIMS has been down for weeks. What should HR do now?",
+      "summary_zh": "",
+      "relevance": 0.0
+    },
+    {
       "title": "18 Best Pre-Employment Assessment Tools To Hire the Right Candidates in 2026",
       "url": "https://www.aihr.com/blog/top-pre-employment-assessment-tools/",
       "published_at": "2026-12-30T10:14:20+00:00",
@@ -394,21 +334,6 @@
       "category": "案例、报告与趋势",
       "id": "cd16e25e40c3",
       "title_zh": "18 Best Pre-Employment Assessment Tools To Hire the Right Candidates in 2026",
-      "summary_zh": "",
-      "relevance": 0.0
-    },
-    {
-      "title": "Helping employees navigate change without emotional hijack",
-      "url": "https://hrzone.com/helping-employees-navigate-change-without-emotional-hijack/",
-      "published_at": "2026-12-24T08:00:00+00:00",
-      "source_id": "hrzone",
-      "source_name": "HRZone",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "ab5dbcdd0e1e",
-      "title_zh": "Helping employees navigate change without emotional hijack",
       "summary_zh": "",
       "relevance": 0.0
     },
@@ -454,51 +379,6 @@
       "category": "案例、报告与趋势",
       "id": "19c9c4f3702a",
       "title_zh": "Workers could see an extra paycheck in 2026. What to know",
-      "summary_zh": "",
-      "relevance": 0.0
-    },
-    {
-      "title": "3 of Colorado's Biggest Cases in 2026",
-      "url": "https://www.littler.com/press/news/3-colorados-biggest-cases-2026",
-      "published_at": "2026-12-24T19:55:51+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "9f4bae34742c",
-      "title_zh": "3 of Colorado's Biggest Cases in 2026",
-      "summary_zh": "",
-      "relevance": 0.0
-    },
-    {
-      "title": "3 Major Wage & Hour Developments of 2026",
-      "url": "https://www.littler.com/press/news/3-major-wage-hour-developments-2026",
-      "published_at": "2026-12-24T19:49:39+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "2149a7c4a486",
-      "title_zh": "3 Major Wage & Hour Developments of 2026",
-      "summary_zh": "",
-      "relevance": 0.0
-    },
-    {
-      "title": "Punching In: Married Workers' Combined Leave Comes to an End",
-      "url": "https://www.littler.com/press/news/punching-married-workers-combined-leave-comes-end",
-      "published_at": "2026-12-24T19:43:54+00:00",
-      "source_id": "littler",
-      "source_name": "Littler",
-      "source_region": "全球",
-      "source_level": "行业媒体",
-      "is_ai_hr": false,
-      "category": "案例、报告与趋势",
-      "id": "41f86ec253e7",
-      "title_zh": "Punching In: Married Workers' Combined Leave Comes to an End",
       "summary_zh": "",
       "relevance": 0.0
     }
